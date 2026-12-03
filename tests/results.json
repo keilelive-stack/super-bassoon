@@ -1,0 +1,360 @@
+{
+  "version": "1.4.0",
+  "tests": 88,
+  "passed": 88,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Profil 0 Status",
+      "passed": true
+    },
+    {
+      "name": "Profil 0 rs",
+      "passed": true
+    },
+    {
+      "name": "Profil 0 GM",
+      "passed": true
+    },
+    {
+      "name": "Profil 0 M",
+      "passed": true
+    },
+    {
+      "name": "Profil 0 Radius 0",
+      "passed": true
+    },
+    {
+      "name": "Profil 0 Dichte 0",
+      "passed": true
+    },
+    {
+      "name": "Profil 0 Rückspektrum 0",
+      "passed": true
+    },
+    {
+      "name": "Profil 0 Radius 1",
+      "passed": true
+    },
+    {
+      "name": "Profil 0 Dichte 1",
+      "passed": true
+    },
+    {
+      "name": "Profil 0 Rückspektrum 1",
+      "passed": true
+    },
+    {
+      "name": "Profil 0 Radius 2",
+      "passed": true
+    },
+    {
+      "name": "Profil 0 Dichte 2",
+      "passed": true
+    },
+    {
+      "name": "Profil 0 Rückspektrum 2",
+      "passed": true
+    },
+    {
+      "name": "Profil 0 Radius 3",
+      "passed": true
+    },
+    {
+      "name": "Profil 0 Dichte 3",
+      "passed": true
+    },
+    {
+      "name": "Profil 0 Rückspektrum 3",
+      "passed": true
+    },
+    {
+      "name": "Profil 0 Radius 4",
+      "passed": true
+    },
+    {
+      "name": "Profil 0 Dichte 4",
+      "passed": true
+    },
+    {
+      "name": "Profil 0 Rückspektrum 4",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 Status",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 rs",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 GM",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 M",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 Radius 0",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 Dichte 0",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 Rückspektrum 0",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 Radius 1",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 Dichte 1",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 Rückspektrum 1",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 Radius 2",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 Dichte 2",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 Rückspektrum 2",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 Radius 3",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 Dichte 3",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 Rückspektrum 3",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 Radius 4",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 Dichte 4",
+      "passed": true
+    },
+    {
+      "name": "Profil 1 Rückspektrum 4",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 Status",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 rs",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 GM",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 M",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 Radius 0",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 Dichte 0",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 Rückspektrum 0",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 Radius 1",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 Dichte 1",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 Rückspektrum 1",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 Radius 2",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 Dichte 2",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 Rückspektrum 2",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 Radius 3",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 Dichte 3",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 Rückspektrum 3",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 Radius 4",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 Dichte 4",
+      "passed": true
+    },
+    {
+      "name": "Profil 2 Rückspektrum 4",
+      "passed": true
+    },
+    {
+      "name": "Kein G: GM und R bleiben bestimmt",
+      "passed": true
+    },
+    {
+      "name": "G verdoppelt nur die nachgelagerte Masse",
+      "passed": true
+    },
+    {
+      "name": "Zielmasse wird zurückgewiesen",
+      "passed": true
+    },
+    {
+      "name": "Datentyp-Zeichenkette kann keine synthetische Freigabe erzeugen",
+      "passed": true
+    },
+    {
+      "name": "Körperradius wird zurückgewiesen",
+      "passed": true
+    },
+    {
+      "name": "Kontrollwerte nicht im Inversionsschema",
+      "passed": true
+    },
+    {
+      "name": "Eine falsche Linie wird erkannt",
+      "passed": true
+    },
+    {
+      "name": "Gemeinsamer Fehler bleibt bei D21 unsichtbar",
+      "passed": true
+    },
+    {
+      "name": "Fehler an einem räumlichen Punkt",
+      "passed": true
+    },
+    {
+      "name": "Gleiche Steigung mit falschem Achsenabschnitt",
+      "passed": true
+    },
+    {
+      "name": "Ein Oberflächenpunkt bestimmt M und R nicht",
+      "passed": true
+    },
+    {
+      "name": "Negative Rotverschiebung",
+      "passed": true
+    },
+    {
+      "name": "Doppelte Linie",
+      "passed": true
+    },
+    {
+      "name": "Falscher Empfängerbereich",
+      "passed": true
+    },
+    {
+      "name": "Endlicher Empfänger korrekt invertiert",
+      "passed": true
+    },
+    {
+      "name": "CSV Anführungszeichen und Dezimalkomma",
+      "passed": true
+    },
+    {
+      "name": "CSV Escape Roundtrip",
+      "passed": true
+    },
+    {
+      "name": "40 Eri B: keine M/R-Eingabe",
+      "passed": true
+    },
+    {
+      "name": "Monte-Carlo wiederholbar",
+      "passed": true
+    },
+    {
+      "name": "Unsichere reale Daten ohne Protokoll bleiben vorläufig",
+      "passed": true
+    },
+    {
+      "name": "Ungültige Korrelation wird zurückgewiesen",
+      "passed": true
+    },
+    {
+      "name": "Nicht-PSD Korrelation wird zurückgewiesen",
+      "passed": true
+    },
+    {
+      "name": "Sehr kleine z direkt ohne Quotientensubtraktion",
+      "passed": true
+    },
+    {
+      "name": "Skalierung: doppelte r und gleiche Spektren",
+      "passed": true
+    },
+    {
+      "name": "Messunsicherheiten werden propagiert",
+      "passed": true
+    },
+    {
+      "name": "Reale vollständige Metadaten ändern Datentyp nicht künstlich",
+      "passed": true
+    },
+    {
+      "name": "Widersprüchliche räumliche Fehler derselben Position",
+      "passed": true
+    },
+    {
+      "name": "Bekannter Korrekturfaktor entfernt Kalibrierung",
+      "passed": true
+    },
+    {
+      "name": "Gemeinsamer K-Fehler verbreitert das Ergebnis",
+      "passed": true
+    },
+    {
+      "name": "Direkte g-Eingabe und log(g)-Eingabe gleichwertig",
+      "passed": true
+    },
+    {
+      "name": "Unsicherheit über z=0 wird sichtbar",
+      "passed": true
+    }
+  ]
+}

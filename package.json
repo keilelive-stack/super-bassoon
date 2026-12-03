@@ -1,0 +1,8 @@
+{
+  "name": "ciq-spektrallabor",
+  "version": "1.4.0",
+  "private": true,
+  "scripts": {
+    "test": "node tests/engine.test.cjs"
+  }
+}

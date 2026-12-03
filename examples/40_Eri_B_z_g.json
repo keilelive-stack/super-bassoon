@@ -1,0 +1,38 @@
+{
+  "schema": "ciq-irp-1.4",
+  "label": "40 Eridani B · publizierte z + log(g)",
+  "mode": "surface_g",
+  "synthetic": false,
+  "metadata": {
+    "geometry": "schwarzschild_static_vacuum",
+    "receiver": "infinity",
+    "frame_corrected": true,
+    "surface_identified": true,
+    "independence_documented": false,
+    "covariance_assumption": "Unkorrelierte z- und log(g)-Fehler; Kovarianz unbekannt.",
+    "source": "Archivierter CIQ-Methodenbericht 02.12.2026, S. 4; Bond, Bergeron & Bédard 2017 / Reid 1996. Nicht neu extern geprüft.",
+    "wavelength_convention": "vacuum"
+  },
+  "settings": {
+    "anchor": "published_shift",
+    "g_si": 6.6743e-11,
+    "g_sigma": 1.5e-15,
+    "samples": 4000,
+    "seed": 42,
+    "sigma_limit": 3
+  },
+  "surface_gravity": {
+    "logg_cgs": 7.957,
+    "sigma_logg": 0.02,
+    "source": "Atmosphärenmodell aus archiviertem Methodenbericht"
+  },
+  "surface": [
+    {
+      "case_id": "40_Eri_B",
+      "line_id": "published_shift",
+      "z": 8.605953656112323e-05,
+      "sigma_z": 4.669897332774129e-06,
+      "source": "Publizierter verarbeiteter Rotverschiebungswert 25,8 ± 1,4 km/s; keine Rohlinien"
+    }
+  ]
+}
