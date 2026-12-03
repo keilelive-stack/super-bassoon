@@ -1,0 +1,51 @@
+{
+  "control": {
+    "GM_m3_s2": 5.937943957791195e+18,
+    "G_si": 6.6743e-11,
+    "M_kg": 8.896729181773663e+28,
+    "R_m": 58202.74946057611,
+    "seed": 87377597697321424566690483532187337096076534946222218379562249903691166679570
+  },
+  "findings": [
+    {
+      "finding": "Modellinterne Rekonstruktion",
+      "status": "PASS"
+    },
+    {
+      "finding": "Fehlende Oberfl\u00e4che wird zur\u00fcckgewiesen; R nicht bestimmbar",
+      "status": "PASS"
+    },
+    {
+      "finding": "Empirische Best\u00e4tigung, Rauschen und systematische Fehler",
+      "status": "OFFEN"
+    }
+  ],
+  "input_seal_sha256": "667e94918e4151e34bb9b0204c200984c2da7d400881c10a08eac0d55fd02e34",
+  "no_surface_case": {
+    "R_m": null,
+    "R_status": "NICHT BESTIMMBAR",
+    "core_error": {
+      "code": "EINGABE",
+      "message": "Getrenntes Oberfl\u00e4chenspektrum fehlt.",
+      "status": "NICHT_AUSWERTBAR"
+    },
+    "core_produced_GM": false,
+    "verdict": "PASS"
+  },
+  "reconstruction": {
+    "GM_m3_s2": 5937943957782553000,
+    "M_kg_from_external_G": 8.896729181760714e+28,
+    "R_m": 58202.74946048623
+  },
+  "relative_errors": {
+    "GM": -1.4555023852835802e-12,
+    "M": -1.4555023852835802e-12,
+    "R": -1.5442092049511302e-12
+  },
+  "result_seal_sha256": "e1309974e102cae6a6c1b90d3f651bf555b57c6618c77cbf69af44ddbf6c1c2e",
+  "surface_case": {
+    "diagnostics_passed": 17,
+    "diagnostics_total": 17,
+    "verdict": "PASS"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "exit_codes": {
+    "profile_only": 1,
+    "profile_surface": 0
+  },
+  "input_seal_sha256": "667e94918e4151e34bb9b0204c200984c2da7d400881c10a08eac0d55fd02e34",
+  "node_version": "v22.23.5",
+  "outputs_sha256": {
+    "profile_only.stderr": "12a2945bb3ecb7b91d23083233915316f637698f5b3b4dccb7040f6a9dfdba6a",
+    "profile_only.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "profile_surface.stderr": "2ee07ea746a5516971c44b890197d266e3ecc3e474cdff1368ece613fc38406c",
+    "profile_surface.stdout": "892b852cf2eecefa163eefd04682d6de37bf0afebc4573c687a426eda1188b08"
+  }
+}
