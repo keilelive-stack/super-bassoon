@@ -1,0 +1,6 @@
+{
+  "positionen_m": [190000, 310000, 570000, 890000],
+  "empfangsreferenz": "infinity",
+  "zulaessige_masse_kg": [1e28, 2e29],
+  "zulaessiger_koerperradius_m": [15000, 80000]
+}
