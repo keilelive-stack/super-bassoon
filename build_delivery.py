@@ -22,7 +22,6 @@ for name in DOCS:
     mime = 'application/pdf' if name.endswith('.pdf') else 'application/json' if name.endswith('.json') else 'text/markdown'
     encoded = base64.b64encode((ROOT / 'docs' / name).read_bytes()).decode('ascii')
     offline = offline.replace(f'href="../docs/{name}"', f'href="data:{mime};base64,{encoded}" download="{name}"')
-offline = offline.replace(f'href="../{NAME}.zip"', f'href="{NAME}.zip"')
 offline = offline.replace('href="../CIQ_IRP_Offline.html"', 'href="#" id="saveSelf"')
 offline = offline.replace('</body>', '<script>document.getElementById("saveSelf").addEventListener("click",function(e){e.preventDefault();const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["<!doctype html>\\n"+document.documentElement.outerHTML],{type:"text/html"}));a.download="CIQ_IRP_Offline.html";a.click();});</script></body>')
 (ROOT / 'CIQ_IRP_Offline.html').write_text(offline, encoding='utf-8')
@@ -45,3 +44,12 @@ with tempfile.TemporaryDirectory(prefix='ciq-release-') as tmp:
     with zipfile.ZipFile(ROOT / (NAME + '.zip')) as archive:
         if archive.testzip() is not None:
             raise RuntimeError('ZIP-Integritätsprüfung fehlgeschlagen.')
+
+files = [p for p in ROOT.iterdir() if p.is_file() and p.name != 'SHA256SUMS.txt']
+for name in ['dist', 'docs', 'examples', 'tests', 'originale', 'upload_originale', 'audit_2026-12-03']:
+    files.extend(p for p in (ROOT / name).rglob('*')
+                 if p.is_file() and 'downloads' not in p.parts and '__pycache__' not in p.parts)
+(ROOT / 'SHA256SUMS.txt').write_text(
+    ''.join(hashlib.sha256(p.read_bytes()).hexdigest() + '  ' + p.relative_to(ROOT).as_posix() + '\n'
+            for p in sorted(files)),
+    encoding='utf-8')

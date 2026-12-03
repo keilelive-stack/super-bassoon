@@ -1,6 +1,8 @@
 # CIQ Spektrallabor · IR-P 1.4.1
 
 Öffne **CIQ_IRP_Offline.html** in einem Browser oder lade die bereitgestellte Online-Anwendung.
+Das vollständige Archiv im Repository heißt **CIQ_IRP_Simulator_v1_4_1.zip**;
+nach dem Entpacken liegt dessen Inhalt bereits lokal vor.
 
 Die vollständige Erklärung steht in docs/CIQ_IRP_Anleitung_fuer_KI_v1_4.pdf und .md.
 Für eine andere KI zuerst docs/AN_ANDERE_KI.md verwenden.
