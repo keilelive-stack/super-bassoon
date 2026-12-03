@@ -1,0 +1,424 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CIQ IR-P 1.4 Messdatenschema",
+  "description": "Operative Validierung zusätzlich durch engine.js. Meter, Sekunden, Kilogramm; Sigma ist Standardunsicherheit. Keine Zielmasse und kein Zielradius.",
+  "type": "object",
+  "required": [
+    "mode",
+    "synthetic",
+    "metadata",
+    "surface"
+  ],
+  "properties": {
+    "schema": {
+      "const": "ciq-irp-1.4"
+    },
+    "label": {
+      "type": "string"
+    },
+    "mode": {
+      "enum": [
+        "profile",
+        "surface_g"
+      ]
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "geometry": {
+          "enum": [
+            "schwarzschild_static_vacuum",
+            "unconfirmed"
+          ]
+        },
+        "receiver": {
+          "enum": [
+            "infinity",
+            "finite"
+          ]
+        },
+        "receiver_radius_m": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ]
+        },
+        "sigma_receiver_radius_m": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ]
+        },
+        "frame_corrected": {
+          "type": "boolean"
+        },
+        "surface_identified": {
+          "type": "boolean"
+        },
+        "independence_documented": {
+          "type": "boolean"
+        },
+        "wavelength_convention": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "covariance_assumption": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "receiver"
+      ]
+    },
+    "settings": {
+      "type": "object",
+      "properties": {
+        "anchor": {
+          "type": "string"
+        },
+        "g_si": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ]
+        },
+        "g_sigma": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "samples": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 20000
+        },
+        "seed": {
+          "type": "integer"
+        },
+        "sigma_limit": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "common_k_sigma": {
+          "type": [
+            "number",
+            "string"
+          ]
+        }
+      }
+    },
+    "profile": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/profile_line"
+      }
+    },
+    "surface": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/surface_line"
+      }
+    },
+    "surface_gravity": {
+      "type": "object",
+      "properties": {
+        "logg_cgs": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "sigma_logg": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "g_m_s2": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "sigma_g": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "source": {
+          "type": "string"
+        }
+      }
+    },
+    "correlations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "a": {
+            "type": "string"
+          },
+          "b": {
+            "type": "string"
+          },
+          "rho": {
+            "type": "number",
+            "minimum": -1,
+            "maximum": 1
+          }
+        },
+        "required": [
+          "a",
+          "b",
+          "rho"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "profile_line": {
+      "type": "object",
+      "properties": {
+        "line_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lambda_A_m": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "lambda_B_m": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "sigma_lambda_A_m": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "sigma_lambda_B_m": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "z": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "sigma_z": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "rho_AB": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "k_correction": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "sigma_k_correction": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "source": {
+          "type": "string"
+        },
+        "profile_id": {
+          "type": "string"
+        },
+        "point_id": {
+          "type": "string"
+        },
+        "r_m": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "sigma_r_m": {
+          "type": [
+            "number",
+            "string"
+          ]
+        }
+      },
+      "required": [
+        "r_m",
+        "line_id"
+      ],
+      "additionalProperties": false,
+      "oneOf": [
+        {
+          "required": [
+            "lambda_A_m",
+            "lambda_B_m"
+          ],
+          "not": {
+            "required": [
+              "z"
+            ]
+          }
+        },
+        {
+          "required": [
+            "z"
+          ],
+          "not": {
+            "anyOf": [
+              {
+                "required": [
+                  "lambda_A_m"
+                ]
+              },
+              {
+                "required": [
+                  "lambda_B_m"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "surface_line": {
+      "type": "object",
+      "properties": {
+        "line_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lambda_A_m": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "lambda_B_m": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "sigma_lambda_A_m": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "sigma_lambda_B_m": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "z": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "sigma_z": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "rho_AB": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "k_correction": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "sigma_k_correction": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "source": {
+          "type": "string"
+        },
+        "profile_id": {
+          "type": "string"
+        },
+        "case_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "line_id"
+      ],
+      "additionalProperties": false,
+      "oneOf": [
+        {
+          "required": [
+            "lambda_A_m",
+            "lambda_B_m"
+          ],
+          "not": {
+            "required": [
+              "z"
+            ]
+          }
+        },
+        {
+          "required": [
+            "z"
+          ],
+          "not": {
+            "anyOf": [
+              {
+                "required": [
+                  "lambda_A_m"
+                ]
+              },
+              {
+                "required": [
+                  "lambda_B_m"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "schema": "ciq-irp-result-1.4",
+  "version": "1.4.0",
+  "status": "VORLAEUFIG",
+  "synthetic": false,
+  "mode": "surface_g",
+  "anchor": "published_shift",
+  "estimate": {
+    "GM_m3_s2": 66039848978813960000,
+    "rs_m": 1469.584833360997,
+    "s_pro_m": null,
+    "M_kg": 9.894647974890845e+29,
+    "g_m_s2": 905732.6008981998
+  },
+  "surfaces": [
+    {
+      "case_id": "40_Eri_B",
+      "R_m": 8539289.208945205,
+      "z": 0.00008605953656112323,
+      "N2": 73019.17558402271,
+      "IR10_equivalent_m": 0.000010000860595365611,
+      "M_kg": 9.894647974890845e+29,
+      "rho_kg_m3": 379355662.465158,
+      "GM_m3_s2": 66039848978813960000,
+      "rs_m": 1469.584833360997,
+      "lines": [
+        {
+          "line_id": "published_shift",
+          "z": 0.00008605953656112323,
+          "D21_minus_1": 0,
+          "z_back": 0.00008605953656112323
+        }
+      ]
+    }
+  ],
+  "channels": {},
+  "uncertainty": {
+    "R:40_Eri_B": {
+      "sigma": 607733.5076657578,
+      "median": 8532208.606745448,
+      "lower95": 7396926.38230938,
+      "upper95": 9753139.052328443
+    },
+    "rho:40_Eri_B": {
+      "sigma": 40553502.699117474,
+      "median": 379865519.44541675,
+      "lower95": 310710151.71568805,
+      "upper95": 467166185.6300834
+    },
+    "GM": {
+      "sigma": 7785106873303059000,
+      "median": 66017656443067320000,
+      "lower95": 51591960444030525000,
+      "upper95": 82621183459498130000
+    },
+    "rs": {
+      "sigma": 173.24199197925535,
+      "median": 1469.0909828381477,
+      "lower95": 1148.0759535993327,
+      "upper95": 1838.5692881485377
+    },
+    "M": {
+      "sigma": 1.1664304893069503e+29,
+      "median": 9.891136347986627e+29,
+      "lower95": 7.729796471069298e+29,
+      "upper95": 1.2378756404523705e+30
+    }
+  },
+  "diagnostics": [],
+  "missing": [
+    "Mindestens zwei unabhängige Linien bei 40_Eri_B",
+    "Unabhängigkeit der Spektralkanäle"
+  ],
+  "warnings": [
+    "Zusätzlicher z+g-Rechenweg; g muss unabhängig aus einer Messung oder einem dokumentierten Atmosphärenmodell stammen.",
+    "Bedingte Rekonstruktion im angegebenen Außenraummodell. Metadaten sind Nutzerangaben; die Software bestätigt die tatsächliche Messgeometrie und die Quelle nicht selbst.",
+    "Kein zusätzlicher gemeinsamer K-Fehler angegeben. D21 kann gemeinsame Fehler nicht ausschließen."
+  ],
+  "monte_carlo": {
+    "requested": 4000,
+    "valid": 4000,
+    "rejected": 0,
+    "seed": 42
+  },
+  "variables": [
+    {
+      "label": "constant:G",
+      "value": 6.6743e-11,
+      "sigma": 1.5e-15
+    },
+    {
+      "label": "z:surface:40_Eri_B:published_shift",
+      "value": 0.00008605953656112323,
+      "sigma": 0.000004669897332774129
+    },
+    {
+      "label": "surface:logg_cgs",
+      "value": 7.957,
+      "sigma": 0.02
+    }
+  ],
+  "correlation_assumption": "Unkorrelierte z- und log(g)-Fehler; Kovarianz unbekannt.",
+  "method": "Direkte z+g-Inversion; keine Massen- oder Radiuseingabe. Kein räumlicher Steigungstest.",
+  "conditions": {
+    "receiver": "infinity",
+    "receiver_radius_m": null,
+    "model": "schwarzschild_static_vacuum"
+  },
+  "inputs": {
+    "schema": "ciq-irp-1.4",
+    "label": "40 Eridani B · publizierte z + log(g)",
+    "mode": "surface_g",
+    "synthetic": false,
+    "metadata": {
+      "geometry": "schwarzschild_static_vacuum",
+      "receiver": "infinity",
+      "frame_corrected": true,
+      "surface_identified": true,
+      "independence_documented": false,
+      "covariance_assumption": "Unkorrelierte z- und log(g)-Fehler; Kovarianz unbekannt.",
+      "source": "Archivierter CIQ-Methodenbericht 02.12.2026, S. 4; Bond, Bergeron & Bédard 2017 / Reid 1996. Nicht neu extern geprüft.",
+      "wavelength_convention": "vacuum"
+    },
+    "settings": {
+      "anchor": "published_shift",
+      "g_si": 6.6743e-11,
+      "g_sigma": 1.5e-15,
+      "samples": 4000,
+      "seed": 42,
+      "sigma_limit": 3
+    },
+    "surface_gravity": {
+      "logg_cgs": 7.957,
+      "sigma_logg": 0.02,
+      "source": "Atmosphärenmodell aus archiviertem Methodenbericht"
+    },
+    "surface": [
+      {
+        "case_id": "40_Eri_B",
+        "line_id": "published_shift",
+        "z": 0.00008605953656112323,
+        "sigma_z": 0.000004669897332774129,
+        "source": "Publizierter verarbeiteter Rotverschiebungswert 25,8 ± 1,4 km/s; keine Rohlinien"
+      }
+    ]
+  },
+  "input_sha256": "381b58cebeec6aba24cc5264231461ed003afa37565684d782344d0e3da1ce53"
+}
