@@ -1,4 +1,4 @@
-# CIQ Spektrallabor · IR-P 1.4
+# CIQ Spektrallabor · IR-P 1.4.1
 
 Öffne **CIQ_IRP_Offline.html** in einem Browser oder lade die bereitgestellte Online-Anwendung.
 
@@ -18,3 +18,18 @@ Reale Daten und historische synthetische Tests bleiben getrennt. Quelle, Einheit
 
 originale/ enthält unveränderte Ausgangsdateien; audit_2026-12-03/ enthält den vorherigen Reproduktionsbefund.
 Die Software benötigt keine externen Spektraldatenbanken.
+
+Ohne G bleiben GM und R verfügbar; M und mittlere Dichte sind **NICHT BESTIMMBAR**.
+JSON exportiert fehlende Größen als `null`, CSV als leere Zahlenfelder mit
+`M_status` und `rho_status`. Ein Vergleich fehlender Größen liefert keine
+Abweichung oder Pull. Vergleichsdateien unterstützen `M_kg`, `R_m` und
+`rho_kg_m3` sowie die zugehörigen `sigma_`-Felder; Unsicherheiten sind
+nichtnegative endliche Standardunsicherheiten. Ohne Vergleichsunsicherheit bleibt
+der Pull offen, statt eine Unsicherheit von null anzunehmen. Fehlende Vergleichswerte werden
+übersprungen, ungültige oder nicht endliche Werte zurückgewiesen.
+
+Das Änderungsprotokoll und die ausgeführten Regressionen stehen in CHANGELOG.md.
+Für die Oberflächen- und Exporttests zuerst im Paketverzeichnis
+`python3 -m http.server 8000 --bind 127.0.0.1` ausführen und dann im Desktop-Browser
+`http://127.0.0.1:8000/tests/browser_regression.html` öffnen. Das vollständige
+Paket kann mit `python3 build_delivery.py` erstellt werden.
