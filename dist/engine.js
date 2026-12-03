@@ -6,7 +6,7 @@
   else root.CIQ = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   'use strict';
-  const C = 299792458, PI = Math.PI, VERSION = '1.4.0';
+  const C = 299792458, PI = Math.PI, VERSION = '1.4.1';
   class InputError extends Error { constructor(message, code = 'EINGABE') { super(message); this.code = code; } }
   function num(v, name, fallback) {
     if (v === '' || v === undefined || v === null) { if (fallback !== undefined) return fallback; throw new InputError(`${name} fehlt.`); }
@@ -204,7 +204,7 @@
       const M=G===null?null:gm/G,rho=M===null?null:3*M/(4*PI*R**3);
       metric(`R:${group.id}`,R);if(rho!==null)metric(`rho:${group.id}`,rho);
       for (const l of group.lines) if(l.id!==n.anchor) { const Ql=q(zline(l));const Rl=n.mode==='profile'?1/(1/rb+Ql*(1/rs-1/rb)):C*C*Ql/(2*g*Math.sqrt(1-Ql));metric(`surface_channel_R:${group.id}:${l.id}`,Rl-R,R); }
-      surfaces.push({case_id:group.id,R_m:R,z,N2,IR10_equivalent_m:1e-5*(1+z),M_kg:M,rho_kg_m3:rho,GM_m3_s2:gm,rs_m:rs,lines:group.lines.map(l=>({line_id:l.id,z:zline(l),D21_minus_1:(zline(l)-z)/(1+z),z_back:zFrom(rs,R,rb)}))});
+      surfaces.push({case_id:group.id,R_m:R,z,N2,IR10_equivalent_m:1e-5*(1+z),M_kg:M,M_status:M===null?'NICHT BESTIMMBAR':'BESTIMMBAR',rho_kg_m3:rho,rho_status:rho===null?'NICHT BESTIMMBAR':'BESTIMMBAR',GM_m3_s2:gm,rs_m:rs,lines:group.lines.map(l=>({line_id:l.id,z:zline(l),D21_minus_1:(zline(l)-z)/(1+z),z_back:zFrom(rs,R,rb)}))});
     }
     metric('GM',gm);metric('rs',rs);if(slope!==undefined)metric('slope',slope);if(G!==null)metric('M',gm/G);
     return {metrics,scales,channels,surfaces,estimate:{GM_m3_s2:gm,rs_m:rs,s_pro_m:slope??null,M_kg:G===null?null:gm/G,g_m_s2:g}};
