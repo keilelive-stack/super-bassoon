@@ -1,0 +1,94 @@
+{
+  "metadata": {
+    "receiver": "finite",
+    "receiver_radius_m": 18639.221304641676
+  },
+  "mode": "profile",
+  "profile": [
+    {
+      "line_id": "line_A",
+      "point_id": "0",
+      "profile_id": "P",
+      "r_m": 1304.7454913249173,
+      "sigma_z": 1e-08,
+      "z": 0.011122333302908342
+    },
+    {
+      "line_id": "line_B",
+      "point_id": "0",
+      "profile_id": "P",
+      "r_m": 1304.7454913249173,
+      "sigma_z": 1e-08,
+      "z": 0.011122317909745945
+    },
+    {
+      "line_id": "line_A",
+      "point_id": "1",
+      "profile_id": "P",
+      "r_m": 1988.1836058284455,
+      "sigma_z": 1e-08,
+      "z": 0.006968136788633405
+    },
+    {
+      "line_id": "line_B",
+      "point_id": "1",
+      "profile_id": "P",
+      "r_m": 1988.1836058284455,
+      "sigma_z": 1e-08,
+      "z": 0.006968162393661412
+    },
+    {
+      "line_id": "line_A",
+      "point_id": "2",
+      "profile_id": "P",
+      "r_m": 3292.929097153363,
+      "sigma_z": 1e-08,
+      "z": 0.003859612733309097
+    },
+    {
+      "line_id": "line_B",
+      "point_id": "2",
+      "profile_id": "P",
+      "r_m": 3292.929097153363,
+      "sigma_z": 1e-08,
+      "z": 0.0038596047922271333
+    },
+    {
+      "line_id": "line_A",
+      "point_id": "3",
+      "profile_id": "P",
+      "r_m": 5405.3741783460855,
+      "sigma_z": 1e-08,
+      "z": 0.002022043054228271
+    },
+    {
+      "line_id": "line_B",
+      "point_id": "3",
+      "profile_id": "P",
+      "r_m": 5405.3741783460855,
+      "sigma_z": 1e-08,
+      "z": 0.002022034158091705
+    }
+  ],
+  "schema": "ciq-irp-1.4",
+  "settings": {
+    "anchor": "line_A",
+    "g_si": null,
+    "samples": 0
+  },
+  "surface": [
+    {
+      "case_id": "surface",
+      "line_id": "line_A",
+      "sigma_z": 1e-08,
+      "z": 0.02476948260053654
+    },
+    {
+      "case_id": "surface",
+      "line_id": "line_B",
+      "sigma_z": 1e-08,
+      "z": 0.024769482288746546
+    }
+  ],
+  "synthetic": true
+}

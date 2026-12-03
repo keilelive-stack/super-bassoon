@@ -1,0 +1,862 @@
+{
+  "cases": [
+    {
+      "all_diagnostics_pass": true,
+      "case": "001",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "c23cbecc2531954704b8ac84865a79a895f25f4ec7e8164efc2bc1f379621b62",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "infinity",
+      "reconstructed": {
+        "GM_m3_s2": 34354134354913650000,
+        "M_kg_from_external_G": 5.1472265788043166e+29,
+        "R_m": 5495.551801669541
+      },
+      "relative_errors": {
+        "GM": 2.2870594307278225e-14,
+        "M": 2.2870594307278225e-14,
+        "R": 2.3314683517128287e-14
+      },
+      "result_sha256": "f0e2bf9e0afb29bc21b8d88b23c9b7409002edef391c5d976729aa0f5e892a73",
+      "scenario": "exact",
+      "truth": {
+        "GM_m3_s2": 3.4354134354912862e+19,
+        "M_kg": 5.147226578804199e+29,
+        "R_m": 5495.551801669413
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "002",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "c308060395cd5c0a44dc6af1c90b54331869cb023aa4be6e89182d30f1b1862f",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "infinity",
+      "reconstructed": {
+        "GM_m3_s2": 35728299729110190000,
+        "M_kg_from_external_G": 5.353115641956489e+29,
+        "R_m": 5715.373873736323
+      },
+      "relative_errors": {
+        "GM": 0.04000000000002357,
+        "M": 0.04000000000002357,
+        "R": 0.04000000000002424
+      },
+      "result_sha256": "2da2cd1a911a0661915e3802481bdea53646c77840b43c29407c9a8ef616d776",
+      "scenario": "scale",
+      "truth": {
+        "GM_m3_s2": 3.4354134354912862e+19,
+        "M_kg": 5.147226578804199e+29,
+        "R_m": 5495.551801669413
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "003",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "6c8ad9afe56f746d93b28accb7c3ae32495072ea6b1a45ac916bde882091a96c",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "infinity",
+      "reconstructed": {
+        "GM_m3_s2": 34354134354913650000,
+        "M_kg_from_external_G": 5.1472265788043166e+29,
+        "R_m": 5475.227536360909
+      },
+      "relative_errors": {
+        "GM": 2.2870594307278225e-14,
+        "M": 2.2870594307278225e-14,
+        "R": -0.0036983120243413437
+      },
+      "result_sha256": "e7b5e9f6062b6effba3185a65c72426ee3798ea70b90fccb56f5fa824fc0f466",
+      "scenario": "doppler",
+      "truth": {
+        "GM_m3_s2": 3.4354134354912862e+19,
+        "M_kg": 5.147226578804199e+29,
+        "R_m": 5495.551801669413
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "004",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "2154cf313068b490e9c905567157e4697191da3e670e9d0c6ea45b4e91068f5a",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "infinity",
+      "reconstructed": {
+        "GM_m3_s2": 34354134354913650000,
+        "M_kg_from_external_G": 5.1472265788043166e+29,
+        "R_m": 5495.551801669547
+      },
+      "relative_errors": {
+        "GM": 2.2870594307278225e-14,
+        "M": 2.2870594307278225e-14,
+        "R": 2.4424906541753444e-14
+      },
+      "result_sha256": "a5f66c309b47603d6110848b059ce1d53ea8df5bfb50587744bdefefccbf97a2",
+      "scenario": "corrected",
+      "truth": {
+        "GM_m3_s2": 3.4354134354912862e+19,
+        "M_kg": 5.147226578804199e+29,
+        "R_m": 5495.551801669413
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": false,
+      "case": "005",
+      "d21_pass": false,
+      "engine_status": "PRUEFUNG_FEHLGESCHLAGEN",
+      "input_sha256": "a9f3e410fdbd7161cf59f57c83d8cfbb71da03c538c9ecadf6f7ed6d98ca2bfc",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "infinity",
+      "reconstructed": {
+        "GM_m3_s2": 34354134354913650000,
+        "M_kg_from_external_G": 5.1472265788043166e+29,
+        "R_m": 5495.551801669541
+      },
+      "relative_errors": {
+        "GM": 2.2870594307278225e-14,
+        "M": 2.2870594307278225e-14,
+        "R": 2.3314683517128287e-14
+      },
+      "result_sha256": "44a67c1a12a46dcc5ecb25e1ca6eebbec066ca08cbb18ea1f0d91614bfa2e0a8",
+      "scenario": "chromatic",
+      "truth": {
+        "GM_m3_s2": 3.4354134354912862e+19,
+        "M_kg": 5.147226578804199e+29,
+        "R_m": 5495.551801669413
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "006",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "aaadc230bb6115047ece43116bc5cfdd89414f959c0fba6fcf6084f5d140fa60",
+      "no_G_outputs_null": true,
+      "noise_pulls": {
+        "GM": 0.2050294154942895,
+        "R": 0.12195564944670209
+      },
+      "receiver": "infinity",
+      "reconstructed": {
+        "GM_m3_s2": 34354145707427635000,
+        "M_kg_from_external_G": 5.147228279733851e+29,
+        "R_m": 5495.552884622659
+      },
+      "relative_errors": {
+        "GM": 3.3045556202537796e-07,
+        "M": 3.3045556202537796e-07,
+        "R": 1.9705996501251377e-07
+      },
+      "result_sha256": "d145e2b23897c25f656b3de5b4451a4dc1b580edae366539fa66331d492d26b4",
+      "scenario": "noise",
+      "truth": {
+        "GM_m3_s2": 3.4354134354912862e+19,
+        "M_kg": 5.147226578804199e+29,
+        "R_m": 5495.551801669413
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "007",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "b62c5aa333743f71f37096aa4aab8e95a5dd7a2fee0ead05a77ecbc7dad3800c",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "finite",
+      "reconstructed": {
+        "GM_m3_s2": 10225383249278691000,
+        "M_kg_from_external_G": 1.5320532863789e+29,
+        "R_m": 2365.6608628835
+      },
+      "relative_errors": {
+        "GM": 1.1102230246251565e-14,
+        "M": 1.1102230246251565e-14,
+        "R": 9.325873406851315e-15
+      },
+      "result_sha256": "c4af53464af9024637ffa6ba837f2017df5229395aab4e3b49d615dd546e8f87",
+      "scenario": "exact",
+      "truth": {
+        "GM_m3_s2": 1.0225383249278579e+19,
+        "M_kg": 1.532053286378883e+29,
+        "R_m": 2365.660862883478
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "008",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "7d8f8777dcc5eceed4b2997ff270d3891dd022c4f1eef964ee335f1b489ce51b",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "finite",
+      "reconstructed": {
+        "GM_m3_s2": 10634398579249840000,
+        "M_kg_from_external_G": 1.593335417834056e+29,
+        "R_m": 2460.2872973988406
+      },
+      "relative_errors": {
+        "GM": 0.04000000000001158,
+        "M": 0.04000000000001158,
+        "R": 0.04000000000001003
+      },
+      "result_sha256": "297ead2ab421c61d64103cf79def31be22e12fdc6cfe0f384244121c5866c9cb",
+      "scenario": "scale",
+      "truth": {
+        "GM_m3_s2": 1.0225383249278579e+19,
+        "M_kg": 1.532053286378883e+29,
+        "R_m": 2365.660862883478
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "009",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "ef203dbd72e2747631020b4c8e69f858f6f6116f7ec74bdc52f06925e92d915a",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "finite",
+      "reconstructed": {
+        "GM_m3_s2": 10225383249278691000,
+        "M_kg_from_external_G": 1.5320532863789e+29,
+        "R_m": 2352.402327895569
+      },
+      "relative_errors": {
+        "GM": 1.1102230246251565e-14,
+        "M": 1.1102230246251565e-14,
+        "R": -0.00560457975863371
+      },
+      "result_sha256": "eadba488d6cb2b05094d277880a38f6658e485b76b12b1f1aa3ecca2596f091f",
+      "scenario": "doppler",
+      "truth": {
+        "GM_m3_s2": 1.0225383249278579e+19,
+        "M_kg": 1.532053286378883e+29,
+        "R_m": 2365.660862883478
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "010",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "5be6d000fc3a6be1666b10cd6a95b8e9478f4cfffc4d81ac120c07210a089e96",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "finite",
+      "reconstructed": {
+        "GM_m3_s2": 10225383249278691000,
+        "M_kg_from_external_G": 1.5320532863789e+29,
+        "R_m": 2365.6608628834956
+      },
+      "relative_errors": {
+        "GM": 1.1102230246251565e-14,
+        "M": 1.1102230246251565e-14,
+        "R": 7.549516567451064e-15
+      },
+      "result_sha256": "a723521d1da580e1e5153f5ef958e01e49d58dc5837ab02f25ac102ce34d354e",
+      "scenario": "corrected",
+      "truth": {
+        "GM_m3_s2": 1.0225383249278579e+19,
+        "M_kg": 1.532053286378883e+29,
+        "R_m": 2365.660862883478
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": false,
+      "case": "011",
+      "d21_pass": false,
+      "engine_status": "PRUEFUNG_FEHLGESCHLAGEN",
+      "input_sha256": "313e0c4bebd2ad4b9d4531af841c31f98caca134e74056d537ca845cc5c4245f",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "finite",
+      "reconstructed": {
+        "GM_m3_s2": 10225383249278691000,
+        "M_kg_from_external_G": 1.5320532863789e+29,
+        "R_m": 2365.6608628835
+      },
+      "relative_errors": {
+        "GM": 1.1102230246251565e-14,
+        "M": 1.1102230246251565e-14,
+        "R": 9.325873406851315e-15
+      },
+      "result_sha256": "665800e6d5e559c7ea6fa96d7941ad018eef3835315f9f973a6fded3f445a87c",
+      "scenario": "chromatic",
+      "truth": {
+        "GM_m3_s2": 1.0225383249278579e+19,
+        "M_kg": 1.532053286378883e+29,
+        "R_m": 2365.660862883478
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "012",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "74f2c7b5d4e4f527e019a16817467d66a5786492f4b74bee8edfd0ebf4d5d088",
+      "no_G_outputs_null": true,
+      "noise_pulls": {
+        "GM": -1.7903007975163003,
+        "R": -1.8783654716551437
+      },
+      "receiver": "finite",
+      "reconstructed": {
+        "GM_m3_s2": 10225322826498906000,
+        "M_kg_from_external_G": 1.532044233327676e+29,
+        "R_m": 2365.6466174135535
+      },
+      "relative_errors": {
+        "GM": -5.909096823075721e-06,
+        "M": -5.909096822853677e-06,
+        "R": -6.021771821962396e-06
+      },
+      "result_sha256": "c7ee2ab57b5f524fde36da23b6f3fa692819bb37389548f57a558d9d8b6db36c",
+      "scenario": "noise",
+      "truth": {
+        "GM_m3_s2": 1.0225383249278579e+19,
+        "M_kg": 1.532053286378883e+29,
+        "R_m": 2365.660862883478
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "013",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "7a5c548847f4c79840eb51a61d2d6def5742bd2474cbbb6a4744284fa2ae1795",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "infinity",
+      "reconstructed": {
+        "GM_m3_s2": 33370887671602830000,
+        "M_kg_from_external_G": 4.9999082557875485e+29,
+        "R_m": 8402.318162057356
+      },
+      "relative_errors": {
+        "GM": 1.176836406102666e-14,
+        "M": 1.176836406102666e-14,
+        "R": 9.547918011776346e-15
+      },
+      "result_sha256": "0e31087d679c7a59b262942fef1f3a732b3b4c119f1faa7e003c440bb4243a09",
+      "scenario": "exact",
+      "truth": {
+        "GM_m3_s2": 3.3370887671602442e+19,
+        "M_kg": 4.99990825578749e+29,
+        "R_m": 8402.318162057276
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "014",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "ca64e82598ba8b89e280118c78aceedb3fe6ca66057103f3fe43cf84f610b162",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "infinity",
+      "reconstructed": {
+        "GM_m3_s2": 34705723178466943000,
+        "M_kg_from_external_G": 5.19990458601905e+29,
+        "R_m": 8738.41088853965
+      },
+      "relative_errors": {
+        "GM": 0.040000000000012026,
+        "M": 0.040000000000012026,
+        "R": 0.04000000000001003
+      },
+      "result_sha256": "e0efb153468272bff3abb68fbec595754022e161379fd74856c004fb957c0be4",
+      "scenario": "scale",
+      "truth": {
+        "GM_m3_s2": 3.3370887671602442e+19,
+        "M_kg": 4.99990825578749e+29,
+        "R_m": 8402.318162057276
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "015",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "547fa1108edb2037145d107e2ae5968325bc64c0dda8df26beef4618fb881628",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "infinity",
+      "reconstructed": {
+        "GM_m3_s2": 33370887671602830000,
+        "M_kg_from_external_G": 4.9999082557875485e+29,
+        "R_m": 8350.653008484072
+      },
+      "relative_errors": {
+        "GM": 1.176836406102666e-14,
+        "M": 1.176836406102666e-14,
+        "R": -0.006148916593817
+      },
+      "result_sha256": "375583bafb82dbd4397b33b1befe214cceb64b3a0575542293df03ded2be32ab",
+      "scenario": "doppler",
+      "truth": {
+        "GM_m3_s2": 3.3370887671602442e+19,
+        "M_kg": 4.99990825578749e+29,
+        "R_m": 8402.318162057276
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "016",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "3e6a9d3d45bd0dc8dbd62d4fc4f59abc676acb8ddc3c9599b9b3ef9b6db8e414",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "infinity",
+      "reconstructed": {
+        "GM_m3_s2": 33370887671602830000,
+        "M_kg_from_external_G": 4.9999082557875485e+29,
+        "R_m": 8402.318162057374
+      },
+      "relative_errors": {
+        "GM": 1.176836406102666e-14,
+        "M": 1.176836406102666e-14,
+        "R": 1.176836406102666e-14
+      },
+      "result_sha256": "30766a0924c8530dcfbaa88850dbf294f569e049b3e20b90eee6960e3c39ff20",
+      "scenario": "corrected",
+      "truth": {
+        "GM_m3_s2": 3.3370887671602442e+19,
+        "M_kg": 4.99990825578749e+29,
+        "R_m": 8402.318162057276
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": false,
+      "case": "017",
+      "d21_pass": false,
+      "engine_status": "PRUEFUNG_FEHLGESCHLAGEN",
+      "input_sha256": "933f303057af69cda4584b6896d38bbc2ab37ac88d9e3c7ba46f55cfd32393c2",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "infinity",
+      "reconstructed": {
+        "GM_m3_s2": 33370887671602830000,
+        "M_kg_from_external_G": 4.9999082557875485e+29,
+        "R_m": 8402.318162057356
+      },
+      "relative_errors": {
+        "GM": 1.176836406102666e-14,
+        "M": 1.176836406102666e-14,
+        "R": 9.547918011776346e-15
+      },
+      "result_sha256": "f618be537f098bdb5e155952b1551f681e6b937ecfe44aebc83879cf2a764f81",
+      "scenario": "chromatic",
+      "truth": {
+        "GM_m3_s2": 3.3370887671602442e+19,
+        "M_kg": 4.99990825578749e+29,
+        "R_m": 8402.318162057276
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "018",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "14ad5eee04daa80ca6c4bbd1a4d58e55beff074b79156f6d84ecce644215c6c4",
+      "no_G_outputs_null": true,
+      "noise_pulls": {
+        "GM": -1.0894307242608023,
+        "R": -1.03975824260403
+      },
+      "receiver": "infinity",
+      "reconstructed": {
+        "GM_m3_s2": 33370794614463440000,
+        "M_kg_from_external_G": 4.999894313180924e+29,
+        "R_m": 8402.295733782272
+      },
+      "relative_errors": {
+        "GM": -2.788572480261209e-06,
+        "M": -2.788572480261209e-06,
+        "R": -2.6692960884977524e-06
+      },
+      "result_sha256": "081e3e7dfac2b5b024834d23982dc08dd1a9fb669b83295d4a54fc5b497847b0",
+      "scenario": "noise",
+      "truth": {
+        "GM_m3_s2": 3.3370887671602442e+19,
+        "M_kg": 4.99990825578749e+29,
+        "R_m": 8402.318162057276
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "019",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "c6711a88b4d570a97d6916dc3072740803961e7e5354043d8448d364581f9e41",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "finite",
+      "reconstructed": {
+        "GM_m3_s2": 3640234409943873000,
+        "M_kg_from_external_G": 5.454106662786919e+28,
+        "R_m": 1517.10298727615
+      },
+      "relative_errors": {
+        "GM": -2.2870594307278225e-14,
+        "M": -2.2870594307278225e-14,
+        "R": -2.4980018054066022e-14
+      },
+      "result_sha256": "b5b9c04a202646b8d89ba6fd810f57a8789b61ba6721c5960d5df77baa1090c8",
+      "scenario": "exact",
+      "truth": {
+        "GM_m3_s2": 3.6402344099439565e+18,
+        "M_kg": 5.454106662787044e+28,
+        "R_m": 1517.102987276188
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "020",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "5f37d91172e9cb12f85da5ee104a9ddb1db37fe686ee4fbd5222218e1c2c78d4",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "finite",
+      "reconstructed": {
+        "GM_m3_s2": 3785843786341629000,
+        "M_kg_from_external_G": 5.672270929298397e+28,
+        "R_m": 1577.7871067671967
+      },
+      "relative_errors": {
+        "GM": 0.0399999999999765,
+        "M": 0.0399999999999765,
+        "R": 0.0399999999999745
+      },
+      "result_sha256": "95ec8a4c2028b8aa713b061fdabe28bf362cf2c2e3bd7ec1e7370b81d99b59b2",
+      "scenario": "scale",
+      "truth": {
+        "GM_m3_s2": 3.6402344099439565e+18,
+        "M_kg": 5.454106662787044e+28,
+        "R_m": 1517.102987276188
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "021",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "fcb675b530c8878cf789a8697a516df97ad22bf71d71d7ded1871e993cfc5643",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "finite",
+      "reconstructed": {
+        "GM_m3_s2": 3640234409943873000,
+        "M_kg_from_external_G": 5.454106662786919e+28,
+        "R_m": 1501.1402254936932
+      },
+      "relative_errors": {
+        "GM": -2.2870594307278225e-14,
+        "M": -2.2870594307278225e-14,
+        "R": -0.010521870905517483
+      },
+      "result_sha256": "90a717630cc0025b3d226fff344766e9516a1ebe3297f9aa776b4096a7fac8de",
+      "scenario": "doppler",
+      "truth": {
+        "GM_m3_s2": 3.6402344099439565e+18,
+        "M_kg": 5.454106662787044e+28,
+        "R_m": 1517.102987276188
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "022",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "5f414b2c77ac8fff678e9d1ec77d180fd7f101afc68457f279991e8efc0de6c0",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "finite",
+      "reconstructed": {
+        "GM_m3_s2": 3640234409943873000,
+        "M_kg_from_external_G": 5.454106662786919e+28,
+        "R_m": 1517.1029872761455
+      },
+      "relative_errors": {
+        "GM": -2.2870594307278225e-14,
+        "M": -2.2870594307278225e-14,
+        "R": -2.7977620220553945e-14
+      },
+      "result_sha256": "bec9b024254cb1d948289790a1e50c0ee3b30a46e839d74e6210a66275c9cace",
+      "scenario": "corrected",
+      "truth": {
+        "GM_m3_s2": 3.6402344099439565e+18,
+        "M_kg": 5.454106662787044e+28,
+        "R_m": 1517.102987276188
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": false,
+      "case": "023",
+      "d21_pass": false,
+      "engine_status": "PRUEFUNG_FEHLGESCHLAGEN",
+      "input_sha256": "60817e160952d2f3f1af9a8865757eb63e0b6663bd535a0153b2addfc33482d9",
+      "no_G_outputs_null": true,
+      "noise_pulls": null,
+      "receiver": "finite",
+      "reconstructed": {
+        "GM_m3_s2": 3640234409943873000,
+        "M_kg_from_external_G": 5.454106662786919e+28,
+        "R_m": 1517.10298727615
+      },
+      "relative_errors": {
+        "GM": -2.2870594307278225e-14,
+        "M": -2.2870594307278225e-14,
+        "R": -2.4980018054066022e-14
+      },
+      "result_sha256": "c1fb6393aff07d73394b2520d286d1a8444d9049b38541aaadad0579dbfb34a1",
+      "scenario": "chromatic",
+      "truth": {
+        "GM_m3_s2": 3.6402344099439565e+18,
+        "M_kg": 5.454106662787044e+28,
+        "R_m": 1517.102987276188
+      },
+      "verdict": "PASS"
+    },
+    {
+      "all_diagnostics_pass": true,
+      "case": "024",
+      "d21_pass": true,
+      "engine_status": "SYNTHETISCH_BESTANDEN",
+      "input_sha256": "2034d33d00e05eafe7e471628b6b50374aa2b7b078d01e9e98b092e77346e640",
+      "no_G_outputs_null": true,
+      "noise_pulls": {
+        "GM": 1.2816714756585634,
+        "R": 1.193492678666978
+      },
+      "receiver": "finite",
+      "reconstructed": {
+        "GM_m3_s2": 3640262379035982000,
+        "M_kg_from_external_G": 5.454148568443106e+28,
+        "R_m": 1517.1135171679744
+      },
+      "relative_errors": {
+        "GM": 7.683321697316003e-06,
+        "M": 7.683321697538048e-06,
+        "R": 6.940789039733275e-06
+      },
+      "result_sha256": "19b58ec0be335f2aceda59534cb3cec20e905e32dfa61968d9825d5b33dd3b67",
+      "scenario": "noise",
+      "truth": {
+        "GM_m3_s2": 3.6402344099439565e+18,
+        "M_kg": 5.454106662787044e+28,
+        "R_m": 1517.102987276188
+      },
+      "verdict": "PASS"
+    }
+  ],
+  "description": "Synthetischer modellinterner Blindtest; kein experimenteller Nachweis.",
+  "findings": [
+    {
+      "finding": "Vordefinierte Inversions- und Gegenprobenkriterien",
+      "status": "PASS"
+    },
+    {
+      "finding": "D21 als alleiniger Schutz gegen gemeinsame Doppler- oder r\u00e4umliche Skalenfehler",
+      "status": "FAIL"
+    },
+    {
+      "finding": "Empirische Best\u00e4tigung an unabh\u00e4ngigen realen Mehrpunkt-Spektraldaten",
+      "status": "OFFEN"
+    },
+    {
+      "finding": "Statistische Abdeckung und Robustheit bei unbekannten systematischen Fehlern",
+      "status": "OFFEN"
+    }
+  ],
+  "protocol": {
+    "G_after_inversion": 6.6743e-11,
+    "generator": "Python random.Random; vorw\u00e4rts Schwarzschild-Rotverschiebung; seed nach Inversion ver\u00f6ffentlicht",
+    "inversion_receipt": {
+      "input_seal_sha256": "499f183dc70a56d42220d1f7e8e3e220d2ecb38e0d53f668e6982eff1d344954",
+      "node_version": "v22.23.5",
+      "results": {
+        "001.json": {
+          "exit_code": 0,
+          "sha256": "f0e2bf9e0afb29bc21b8d88b23c9b7409002edef391c5d976729aa0f5e892a73"
+        },
+        "002.json": {
+          "exit_code": 0,
+          "sha256": "2da2cd1a911a0661915e3802481bdea53646c77840b43c29407c9a8ef616d776"
+        },
+        "003.json": {
+          "exit_code": 0,
+          "sha256": "e7b5e9f6062b6effba3185a65c72426ee3798ea70b90fccb56f5fa824fc0f466"
+        },
+        "004.json": {
+          "exit_code": 0,
+          "sha256": "a5f66c309b47603d6110848b059ce1d53ea8df5bfb50587744bdefefccbf97a2"
+        },
+        "005.json": {
+          "exit_code": 2,
+          "sha256": "44a67c1a12a46dcc5ecb25e1ca6eebbec066ca08cbb18ea1f0d91614bfa2e0a8"
+        },
+        "006.json": {
+          "exit_code": 0,
+          "sha256": "d145e2b23897c25f656b3de5b4451a4dc1b580edae366539fa66331d492d26b4"
+        },
+        "007.json": {
+          "exit_code": 0,
+          "sha256": "c4af53464af9024637ffa6ba837f2017df5229395aab4e3b49d615dd546e8f87"
+        },
+        "008.json": {
+          "exit_code": 0,
+          "sha256": "297ead2ab421c61d64103cf79def31be22e12fdc6cfe0f384244121c5866c9cb"
+        },
+        "009.json": {
+          "exit_code": 0,
+          "sha256": "eadba488d6cb2b05094d277880a38f6658e485b76b12b1f1aa3ecca2596f091f"
+        },
+        "010.json": {
+          "exit_code": 0,
+          "sha256": "a723521d1da580e1e5153f5ef958e01e49d58dc5837ab02f25ac102ce34d354e"
+        },
+        "011.json": {
+          "exit_code": 2,
+          "sha256": "665800e6d5e559c7ea6fa96d7941ad018eef3835315f9f973a6fded3f445a87c"
+        },
+        "012.json": {
+          "exit_code": 0,
+          "sha256": "c7ee2ab57b5f524fde36da23b6f3fa692819bb37389548f57a558d9d8b6db36c"
+        },
+        "013.json": {
+          "exit_code": 0,
+          "sha256": "0e31087d679c7a59b262942fef1f3a732b3b4c119f1faa7e003c440bb4243a09"
+        },
+        "014.json": {
+          "exit_code": 0,
+          "sha256": "e0efb153468272bff3abb68fbec595754022e161379fd74856c004fb957c0be4"
+        },
+        "015.json": {
+          "exit_code": 0,
+          "sha256": "375583bafb82dbd4397b33b1befe214cceb64b3a0575542293df03ded2be32ab"
+        },
+        "016.json": {
+          "exit_code": 0,
+          "sha256": "30766a0924c8530dcfbaa88850dbf294f569e049b3e20b90eee6960e3c39ff20"
+        },
+        "017.json": {
+          "exit_code": 2,
+          "sha256": "f618be537f098bdb5e155952b1551f681e6b937ecfe44aebc83879cf2a764f81"
+        },
+        "018.json": {
+          "exit_code": 0,
+          "sha256": "081e3e7dfac2b5b024834d23982dc08dd1a9fb669b83295d4a54fc5b497847b0"
+        },
+        "019.json": {
+          "exit_code": 0,
+          "sha256": "b5b9c04a202646b8d89ba6fd810f57a8789b61ba6721c5960d5df77baa1090c8"
+        },
+        "020.json": {
+          "exit_code": 0,
+          "sha256": "95ec8a4c2028b8aa713b061fdabe28bf362cf2c2e3bd7ec1e7370b81d99b59b2"
+        },
+        "021.json": {
+          "exit_code": 0,
+          "sha256": "90a717630cc0025b3d226fff344766e9516a1ebe3297f9aa776b4096a7fac8de"
+        },
+        "022.json": {
+          "exit_code": 0,
+          "sha256": "bec9b024254cb1d948289790a1e50c0ee3b30a46e839d74e6210a66275c9cace"
+        },
+        "023.json": {
+          "exit_code": 2,
+          "sha256": "c1fb6393aff07d73394b2520d286d1a8444d9049b38541aaadad0579dbfb34a1"
+        },
+        "024.json": {
+          "exit_code": 0,
+          "sha256": "19b58ec0be335f2aceda59534cb3cec20e905e32dfa61968d9825d5b33dd3b67"
+        }
+      }
+    },
+    "limitation": "SHA-256 ohne extern verankertes Siegel belegt weder Zeitpunkt noch Autorenschaft oder unbeobachtete Geheimhaltung; Prozesse laufen unter derselben Benutzerkennung.",
+    "no_G_in_engine": true,
+    "noise": "unabh\u00e4ngig normalverteilt in z, sigma=1e-8, lineare Unsicherheiten, keine Monte-Carlo-Ziehungen",
+    "os_isolation": false,
+    "precommitted_seal": {
+      "cli_sha256": "9acb1e7c8fc8de54fb5800499fa33737612793e98c4479c78fde86a9f72203b4",
+      "engine_sha256": "068858fd0ff331647d6f54cf6dad6f4da9d3e72efa1a5567a7775c1fdd4f1511",
+      "input_sha256": {
+        "001.json": "c23cbecc2531954704b8ac84865a79a895f25f4ec7e8164efc2bc1f379621b62",
+        "002.json": "c308060395cd5c0a44dc6af1c90b54331869cb023aa4be6e89182d30f1b1862f",
+        "003.json": "6c8ad9afe56f746d93b28accb7c3ae32495072ea6b1a45ac916bde882091a96c",
+        "004.json": "2154cf313068b490e9c905567157e4697191da3e670e9d0c6ea45b4e91068f5a",
+        "005.json": "a9f3e410fdbd7161cf59f57c83d8cfbb71da03c538c9ecadf6f7ed6d98ca2bfc",
+        "006.json": "aaadc230bb6115047ece43116bc5cfdd89414f959c0fba6fcf6084f5d140fa60",
+        "007.json": "b62c5aa333743f71f37096aa4aab8e95a5dd7a2fee0ead05a77ecbc7dad3800c",
+        "008.json": "7d8f8777dcc5eceed4b2997ff270d3891dd022c4f1eef964ee335f1b489ce51b",
+        "009.json": "ef203dbd72e2747631020b4c8e69f858f6f6116f7ec74bdc52f06925e92d915a",
+        "010.json": "5be6d000fc3a6be1666b10cd6a95b8e9478f4cfffc4d81ac120c07210a089e96",
+        "011.json": "313e0c4bebd2ad4b9d4531af841c31f98caca134e74056d537ca845cc5c4245f",
+        "012.json": "74f2c7b5d4e4f527e019a16817467d66a5786492f4b74bee8edfd0ebf4d5d088",
+        "013.json": "7a5c548847f4c79840eb51a61d2d6def5742bd2474cbbb6a4744284fa2ae1795",
+        "014.json": "ca64e82598ba8b89e280118c78aceedb3fe6ca66057103f3fe43cf84f610b162",
+        "015.json": "547fa1108edb2037145d107e2ae5968325bc64c0dda8df26beef4618fb881628",
+        "016.json": "3e6a9d3d45bd0dc8dbd62d4fc4f59abc676acb8ddc3c9599b9b3ef9b6db8e414",
+        "017.json": "933f303057af69cda4584b6896d38bbc2ab37ac88d9e3c7ba46f55cfd32393c2",
+        "018.json": "14ad5eee04daa80ca6c4bbd1a4d58e55beff074b79156f6d84ecce644215c6c4",
+        "019.json": "c6711a88b4d570a97d6916dc3072740803961e7e5354043d8448d364581f9e41",
+        "020.json": "5f37d91172e9cb12f85da5ee104a9ddb1db37fe686ee4fbd5222218e1c2c78d4",
+        "021.json": "fcb675b530c8878cf789a8697a516df97ad22bf71d71d7ded1871e993cfc5643",
+        "022.json": "5f414b2c77ac8fff678e9d1ec77d180fd7f101afc68457f279991e8efc0de6c0",
+        "023.json": "60817e160952d2f3f1af9a8865757eb63e0b6663bd535a0153b2addfc33482d9",
+        "024.json": "2034d33d00e05eafe7e471628b6b50374aa2b7b078d01e9e98b092e77346e640"
+      },
+      "protocol_sha256": "3cb01df177bb3bc4bac4e36ecb02b60c97cbc406f76ee61c1437c852035c5e78",
+      "tolerances": {
+        "doppler_minimum_bias": 0.0001,
+        "exact_relative": 1e-09,
+        "noise_pull_limit": 3,
+        "scale_relative": 1e-09
+      },
+      "truth_sha256": "94a4c048d98a54b890a10a5c7d20522e8b02d8ac5374eb569d794a8ce8156c9b"
+    },
+    "seed": 146220471335166472863788119284238993275,
+    "separate_processes": true
+  },
+  "summary": {
+    "cases": 24,
+    "failed": 0,
+    "passed": 24
+  }
+}

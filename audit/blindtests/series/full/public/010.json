@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "receiver": "finite",
+    "receiver_radius_m": 70969.82588650433
+  },
+  "mode": "profile",
+  "profile": [
+    {
+      "line_id": "line_A",
+      "point_id": "0",
+      "profile_id": "P",
+      "r_m": 4967.887812055304,
+      "sigma_z": 0,
+      "z": 0.02207718496288913
+    },
+    {
+      "line_id": "line_B",
+      "point_id": "0",
+      "profile_id": "P",
+      "r_m": 4967.887812055304,
+      "sigma_z": 0,
+      "z": 0.02207718496288913
+    },
+    {
+      "line_id": "line_A",
+      "point_id": "1",
+      "profile_id": "P",
+      "r_m": 7570.11476122713,
+      "sigma_z": 0,
+      "z": 0.013747654906617335
+    },
+    {
+      "line_id": "line_B",
+      "point_id": "1",
+      "profile_id": "P",
+      "r_m": 7570.11476122713,
+      "sigma_z": 0,
+      "z": 0.013747654906617335
+    },
+    {
+      "line_id": "line_A",
+      "point_id": "2",
+      "profile_id": "P",
+      "r_m": 12538.002573282432,
+      "sigma_z": 0,
+      "z": 0.00758048057142946
+    },
+    {
+      "line_id": "line_B",
+      "point_id": "2",
+      "profile_id": "P",
+      "r_m": 12538.002573282432,
+      "sigma_z": 0,
+      "z": 0.00758048057142946
+    },
+    {
+      "line_id": "line_A",
+      "point_id": "3",
+      "profile_id": "P",
+      "r_m": 20581.249507086257,
+      "sigma_z": 0,
+      "z": 0.00396089960021917
+    },
+    {
+      "line_id": "line_B",
+      "point_id": "3",
+      "profile_id": "P",
+      "r_m": 20581.249507086257,
+      "sigma_z": 0,
+      "z": 0.00396089960021917
+    }
+  ],
+  "schema": "ciq-irp-1.4",
+  "settings": {
+    "anchor": "line_A",
+    "g_si": null,
+    "samples": 0
+  },
+  "surface": [
+    {
+      "case_id": "surface",
+      "k_correction": 1.000300045013503,
+      "line_id": "line_A",
+      "sigma_z": 0,
+      "z": 0.050494101351233
+    },
+    {
+      "case_id": "surface",
+      "k_correction": 1.000300045013503,
+      "line_id": "line_B",
+      "sigma_z": 0,
+      "z": 0.050494101351233
+    }
+  ],
+  "synthetic": true
+}

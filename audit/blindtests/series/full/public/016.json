@@ -1,0 +1,95 @@
+{
+  "metadata": {
+    "receiver": "infinity"
+  },
+  "mode": "profile",
+  "profile": [
+    {
+      "line_id": "line_A",
+      "point_id": "0",
+      "profile_id": "P",
+      "r_m": 17644.86814032028,
+      "sigma_z": 0,
+      "z": 0.021731412943907902
+    },
+    {
+      "line_id": "line_B",
+      "point_id": "0",
+      "profile_id": "P",
+      "r_m": 17644.86814032028,
+      "sigma_z": 0,
+      "z": 0.021731412943907902
+    },
+    {
+      "line_id": "line_A",
+      "point_id": "1",
+      "profile_id": "P",
+      "r_m": 26887.418118583286,
+      "sigma_z": 0,
+      "z": 0.014102277080912051
+    },
+    {
+      "line_id": "line_B",
+      "point_id": "1",
+      "profile_id": "P",
+      "r_m": 26887.418118583286,
+      "sigma_z": 0,
+      "z": 0.014102277080912051
+    },
+    {
+      "line_id": "line_A",
+      "point_id": "2",
+      "profile_id": "P",
+      "r_m": 44532.28625890356,
+      "sigma_z": 0,
+      "z": 0.008443546705773075
+    },
+    {
+      "line_id": "line_B",
+      "point_id": "2",
+      "profile_id": "P",
+      "r_m": 44532.28625890356,
+      "sigma_z": 0,
+      "z": 0.008443546705773075
+    },
+    {
+      "line_id": "line_A",
+      "point_id": "3",
+      "profile_id": "P",
+      "r_m": 73100.16800989829,
+      "sigma_z": 0,
+      "z": 0.005118378332207296
+    },
+    {
+      "line_id": "line_B",
+      "point_id": "3",
+      "profile_id": "P",
+      "r_m": 73100.16800989829,
+      "sigma_z": 0,
+      "z": 0.005118378332207296
+    }
+  ],
+  "schema": "ciq-irp-1.4",
+  "settings": {
+    "anchor": "line_A",
+    "g_si": null,
+    "samples": 0
+  },
+  "surface": [
+    {
+      "case_id": "surface",
+      "k_correction": 1.000300045013503,
+      "line_id": "line_A",
+      "sigma_z": 0,
+      "z": 0.04766762265776148
+    },
+    {
+      "case_id": "surface",
+      "k_correction": 1.000300045013503,
+      "line_id": "line_B",
+      "sigma_z": 0,
+      "z": 0.04766762265776148
+    }
+  ],
+  "synthetic": true
+}

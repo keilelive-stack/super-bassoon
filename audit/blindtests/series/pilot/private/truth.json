@@ -1,0 +1,246 @@
+{
+  "G": 6.6743e-11,
+  "cases": {
+    "001": {
+      "GM_m3_s2": 3.355468099480759e+19,
+      "M_kg": 5.027445723867311e+29,
+      "R_m": 21113.516162863532,
+      "body": 0,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "infinity",
+      "scale_factor": 1.0,
+      "scenario": "exact"
+    },
+    "002": {
+      "GM_m3_s2": 3.355468099480759e+19,
+      "M_kg": 5.027445723867311e+29,
+      "R_m": 21113.516162863532,
+      "body": 0,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "infinity",
+      "scale_factor": 1.04,
+      "scenario": "scale"
+    },
+    "003": {
+      "GM_m3_s2": 3.355468099480759e+19,
+      "M_kg": 5.027445723867311e+29,
+      "R_m": 21113.516162863532,
+      "body": 0,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "infinity",
+      "scale_factor": 1.0,
+      "scenario": "doppler"
+    },
+    "004": {
+      "GM_m3_s2": 3.355468099480759e+19,
+      "M_kg": 5.027445723867311e+29,
+      "R_m": 21113.516162863532,
+      "body": 0,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "infinity",
+      "scale_factor": 1.0,
+      "scenario": "corrected"
+    },
+    "005": {
+      "GM_m3_s2": 3.355468099480759e+19,
+      "M_kg": 5.027445723867311e+29,
+      "R_m": 21113.516162863532,
+      "body": 0,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "infinity",
+      "scale_factor": 1.0,
+      "scenario": "chromatic"
+    },
+    "006": {
+      "GM_m3_s2": 3.355468099480759e+19,
+      "M_kg": 5.027445723867311e+29,
+      "R_m": 21113.516162863532,
+      "body": 0,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "infinity",
+      "scale_factor": 1.0,
+      "scenario": "noise"
+    },
+    "007": {
+      "GM_m3_s2": 1.5817072717172525e+19,
+      "M_kg": 2.3698474322659344e+29,
+      "R_m": 5265.577509744226,
+      "body": 1,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "finite",
+      "scale_factor": 1.0,
+      "scenario": "exact"
+    },
+    "008": {
+      "GM_m3_s2": 1.5817072717172525e+19,
+      "M_kg": 2.3698474322659344e+29,
+      "R_m": 5265.577509744226,
+      "body": 1,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "finite",
+      "scale_factor": 1.04,
+      "scenario": "scale"
+    },
+    "009": {
+      "GM_m3_s2": 1.5817072717172525e+19,
+      "M_kg": 2.3698474322659344e+29,
+      "R_m": 5265.577509744226,
+      "body": 1,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "finite",
+      "scale_factor": 1.0,
+      "scenario": "doppler"
+    },
+    "010": {
+      "GM_m3_s2": 1.5817072717172525e+19,
+      "M_kg": 2.3698474322659344e+29,
+      "R_m": 5265.577509744226,
+      "body": 1,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "finite",
+      "scale_factor": 1.0,
+      "scenario": "corrected"
+    },
+    "011": {
+      "GM_m3_s2": 1.5817072717172525e+19,
+      "M_kg": 2.3698474322659344e+29,
+      "R_m": 5265.577509744226,
+      "body": 1,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "finite",
+      "scale_factor": 1.0,
+      "scenario": "chromatic"
+    },
+    "012": {
+      "GM_m3_s2": 1.5817072717172525e+19,
+      "M_kg": 2.3698474322659344e+29,
+      "R_m": 5265.577509744226,
+      "body": 1,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "finite",
+      "scale_factor": 1.0,
+      "scenario": "noise"
+    },
+    "013": {
+      "GM_m3_s2": 2.6606414003456435e+18,
+      "M_kg": 3.986397675180384e+28,
+      "R_m": 900.3912772185241,
+      "body": 2,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "infinity",
+      "scale_factor": 1.0,
+      "scenario": "exact"
+    },
+    "014": {
+      "GM_m3_s2": 2.6606414003456435e+18,
+      "M_kg": 3.986397675180384e+28,
+      "R_m": 900.3912772185241,
+      "body": 2,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "infinity",
+      "scale_factor": 1.04,
+      "scenario": "scale"
+    },
+    "015": {
+      "GM_m3_s2": 2.6606414003456435e+18,
+      "M_kg": 3.986397675180384e+28,
+      "R_m": 900.3912772185241,
+      "body": 2,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "infinity",
+      "scale_factor": 1.0,
+      "scenario": "doppler"
+    },
+    "016": {
+      "GM_m3_s2": 2.6606414003456435e+18,
+      "M_kg": 3.986397675180384e+28,
+      "R_m": 900.3912772185241,
+      "body": 2,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "infinity",
+      "scale_factor": 1.0,
+      "scenario": "corrected"
+    },
+    "017": {
+      "GM_m3_s2": 2.6606414003456435e+18,
+      "M_kg": 3.986397675180384e+28,
+      "R_m": 900.3912772185241,
+      "body": 2,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "infinity",
+      "scale_factor": 1.0,
+      "scenario": "chromatic"
+    },
+    "018": {
+      "GM_m3_s2": 2.6606414003456435e+18,
+      "M_kg": 3.986397675180384e+28,
+      "R_m": 900.3912772185241,
+      "body": 2,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "infinity",
+      "scale_factor": 1.0,
+      "scenario": "noise"
+    },
+    "019": {
+      "GM_m3_s2": 1.3771039015415526e+18,
+      "M_kg": 2.063293381390637e+28,
+      "R_m": 621.3073768213892,
+      "body": 3,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "finite",
+      "scale_factor": 1.0,
+      "scenario": "exact"
+    },
+    "020": {
+      "GM_m3_s2": 1.3771039015415526e+18,
+      "M_kg": 2.063293381390637e+28,
+      "R_m": 621.3073768213892,
+      "body": 3,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "finite",
+      "scale_factor": 1.04,
+      "scenario": "scale"
+    },
+    "021": {
+      "GM_m3_s2": 1.3771039015415526e+18,
+      "M_kg": 2.063293381390637e+28,
+      "R_m": 621.3073768213892,
+      "body": 3,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "finite",
+      "scale_factor": 1.0,
+      "scenario": "doppler"
+    },
+    "022": {
+      "GM_m3_s2": 1.3771039015415526e+18,
+      "M_kg": 2.063293381390637e+28,
+      "R_m": 621.3073768213892,
+      "body": 3,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "finite",
+      "scale_factor": 1.0,
+      "scenario": "corrected"
+    },
+    "023": {
+      "GM_m3_s2": 1.3771039015415526e+18,
+      "M_kg": 2.063293381390637e+28,
+      "R_m": 621.3073768213892,
+      "body": 3,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "finite",
+      "scale_factor": 1.0,
+      "scenario": "chromatic"
+    },
+    "024": {
+      "GM_m3_s2": 1.3771039015415526e+18,
+      "M_kg": 2.063293381390637e+28,
+      "R_m": 621.3073768213892,
+      "body": 3,
+      "doppler_factor": 1.000300045013503,
+      "receiver": "finite",
+      "scale_factor": 1.0,
+      "scenario": "noise"
+    }
+  },
+  "seed": 20261203
+}
