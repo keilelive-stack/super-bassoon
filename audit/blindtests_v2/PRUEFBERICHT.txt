@@ -1,0 +1,109 @@
+CIQ IR-P: Ergänzender synthetischer Blindtest v2
+================================================
+
+Zweck und Versuchsplan
+----------------------
+Dieser Test ergänzt das unveränderte Archiv ../blindtests/. Insbesondere
+bleiben die dortigen PASS-, FAIL- und OFFEN-Befunde, der Rausch-Ausreißer
+und die Gegenbeispiele für D21 erhalten. Hier wird die dort festgestellte
+radiusabhängige Wahl von Profilpositionen vermieden.
+
+Vor der Zielziehung wurden die absoluten Positionen 190000, 310000, 570000 und
+890000 m sowie die zulässigen Bereiche 1e28 bis 2e29 kg und 15000 bis 80000 m
+in positions.json festgelegt und zusammen mit dem Protokoll im Git-Zweig
+festgeschrieben. Die Positionen sind weder Vielfache des Zielradius noch des
+Schwarzschild-Radius; alle zulässigen Körper liegen innerhalb der kleinsten
+Position und außerhalb ihres Schwarzschild-Radius. Keine endliche
+Empfangsposition wurde verwendet: Empfangsreferenz ist unendlich.
+
+Der Generator zog erst danach mit geheimem Zufallsseed einen Zielkörper,
+schrieb die Kontrolle separat und erzeugte zwei Eingaben: ein Profil mit
+getrenntem Oberflächenspektrum und dasselbe Profil ohne Oberfläche.
+Datengenerator, Inversion und Vergleich liefen als separate Prozesse. Der
+Inversion wurden keine Kontrollwerte und kein Seed übergeben. Eingabe- und
+Kontrollhash wurden vor der Inversion, die Hashes beider stdout- und
+stderr-Ergebnisse vor dem Kontrollvergleich ausgegeben. Der Vergleich prüfte
+alle Hashes, bevor er die Kontrollwerte öffnete. Die Treffergrenze von 1e-9
+relativer Abweichung war im Protokoll vor der Ziehung festgelegt.
+
+Dieser Test nutzt dieselbe statische Schwarzschild-Vorwärtsgleichung wie der
+Kern und rauschfreie, identische synthetische z-Werte in zwei Kanälen. Es sind
+keine unabhängigen realen Linienmessungen. Die Referenz ist unendlich, die
+räumlichen Kalibrierungen sind ideal, und die Oberfläche wird korrekt
+identifiziert. Eine Monte-Carlo-Simulation wurde nicht durchgeführt.
+
+Ergebnisse
+----------
+Die vollständigen Eingaben, Ausgaben, Fehlermeldungen, Kontrollwerte und
+Einzelfallbefunde stehen in public/, output/, private/ und report.json.
+
+Mit Oberflächenspektrum:
+  GM:     5.937943957782553e18 m³/s²
+  R:      58202.74946048623 m
+  M:      8.896729181760714e28 kg, erst nach Inversion mit unabhängigem G
+  Kontrolle GM: 5.937943957791195e18 m³/s²
+  Kontrolle R:  58202.74946057611 m
+  Kontrolle M:  8.896729181773663e28 kg
+  Relative Fehler GM/M: -1.4555023852835802e-12
+  Relativer Fehler R:   -1.5442092049511302e-12
+  PASS: 17/17 Kerndiagnosen; alle relativen Fehler kleiner 1e-9.
+  Im Kern war G nicht angegeben; Masse und Dichte sind dort null.
+
+Ohne Oberflächenspektrum:
+  PASS: R = NICHT BESTIMMBAR, R_m = null im Vergleichsbericht.
+  Der unveränderte Kern lehnt die vollständige Eingabe ab mit Exit 1 und
+  „Getrenntes Oberflächenspektrum fehlt.“ Er liefert für diesen Fall weder
+  Radius noch GM. Der Status R stammt ausdrücklich aus dem Prüfbericht,
+  nicht aus einer gesonderten erfolgreichen Kernrechnung. Aus einem gültigen
+  Profil wäre GM prinzipiell ermittelbar, aber die verwendete CLI bietet
+  diesen Profil-Teilweg ohne Oberfläche nicht als Ergebnis an.
+
+OFFEN: empirische Bestätigung, statistische Abdeckung und Robustheit gegenüber
+Rauschen, gemeinsamen Spektralfehlern und fehlerhafter räumlicher Kalibrierung.
+Der hier erzielte PASS belegt keine physikalische Gültigkeit an Messdaten.
+
+Siegel und Einschränkungen
+-------------------------
+Eingabesiegel vor Inversion:
+  667e94918e4151e34bb9b0204c200984c2da7d400881c10a08eac0d55fd02e34
+Ergebnissiegel vor Kontrollvergleich:
+  e1309974e102cae6a6c1b90d3f651bf555b57c6618c77cbf69af44ddbf6c1c2e
+Die zugehörigen vollständigen SHA-256-Listen stehen in public/input_seal.json
+und output/result_seal.json. SHA256SUMS.txt deckt das ganze v2-Archiv außer
+sich selbst ab. Der Kontrollhash bindet den 256-Bit-Seed und die Zielwerte
+gemeinsam; beide sind nach dem Vergleich in private/control.json veröffentlicht.
+
+Die Festlegungen und Siegel sind nicht extern zeitstempelbeglaubigt. Es gibt
+keine Betriebssystemisolation zwischen Prozessen derselben Benutzerkennung:
+Ein privilegierter Beteiligter hätte die Kontrollwerte lesen oder Dateien
+austauschen können. Hashes allein beweisen weder Geheimhaltung noch Zeitpunkt
+oder unabhängige Urheberschaft. Öffentliche Spektren tragen absichtlich
+Information über die Zielparameter; beseitigt ist die zusätzliche
+Radiusinformation durch die Auswahl der Messpositionen, nicht die
+Rekonstruierbarkeit aus den Spektren selbst. Der Seed ist nun veröffentlicht;
+eine Wiederholung dieser Daten ist kein neuer Blindtest.
+
+Wiederholung
+------------
+  ROOT=/home/runner/work/super-bassoon/super-bassoon
+  A="$ROOT/audit/blindtests_v2"
+  (cd "$A" && sha256sum -c SHA256SUMS.txt)
+  python3 "$A/test_protocol.py"
+  T=$(mktemp -d /tmp/ciq-v2-repeat-XXXXXX)
+  python3 "$A/protocol.py" invert --public "$A/public" --output "$T/output"
+  python3 "$A/protocol.py" compare --public "$A/public" --private "$A/private" --output "$T/output" --report "$T/report.json"
+  cmp "$T/report.json" "$A/report.json"
+
+Die Wiederholung benötigt den unveränderten Rechenkern und cli.cjs im
+Repository sowie das unveränderte Protokoll und positions.json. Hashprüfungen
+erkennen Abweichungen. Bei anderer Node-Version können Ergebnis- oder
+Quittungsbytes abweichen; dann ist ein Vergleich der Zahlen mit der
+vorgegebenen Toleranz erforderlich. Der archivierte Lauf verwendete Node
+v22.23.5 und Python 3.12.3.
+
+Für einen NEUEN synthetischen Test kann generate mit neuen --public- und
+--private-Verzeichnissen in /tmp ausgeführt werden, danach invert nur mit
+--public und --output und erst danach compare mit --private. Das bestehende
+Archiv darf nicht überschrieben werden. Der neue Seed ist zufällig und wird
+erst beim Vergleich veröffentlicht; die oben erläuterte fehlende harte
+Isolation gilt weiterhin.

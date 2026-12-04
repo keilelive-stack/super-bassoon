@@ -1,0 +1,513 @@
+{
+  "schema": "ciq-irp-result-1.4",
+  "version": "1.4.1",
+  "status": "SYNTHETISCH_BESTANDEN",
+  "synthetic": true,
+  "mode": "profile",
+  "anchor": "line_A",
+  "estimate": {
+    "GM_m3_s2": 33554216316514742000,
+    "rs_m": 746.6820133081073,
+    "s_pro_m": 0.016829614736111026,
+    "M_kg": null,
+    "g_m_s2": null
+  },
+  "surfaces": [
+    {
+      "case_id": "surface",
+      "R_m": 21113.230071802827,
+      "z": 0.01816608574155206,
+      "N2": 355.32752794331526,
+      "IR10_equivalent_m": 0.000010181660857415521,
+      "M_kg": null,
+      "M_status": "NICHT BESTIMMBAR",
+      "rho_kg_m3": null,
+      "rho_status": "NICHT BESTIMMBAR",
+      "GM_m3_s2": 33554216316514742000,
+      "rs_m": 746.6820133081073,
+      "lines": [
+        {
+          "line_id": "line_A",
+          "z": 0.01816608574155206,
+          "D21_minus_1": 0,
+          "z_back": 0.018166085741552065
+        },
+        {
+          "line_id": "line_B",
+          "z": 0.018166077257502505,
+          "D21_minus_1": -8.33267742409678e-9,
+          "z_back": 0.018166085741552065
+        }
+      ]
+    }
+  ],
+  "channels": {
+    "line_A": {
+      "slope": 0.016829614736111026,
+      "rs_m": 746.6820133081073,
+      "GM_m3_s2": 33554216316514742000,
+      "intercept": -0.010646029219287811,
+      "points": [
+        {
+          "point_id": "0",
+          "r_m": 44338.38394201342,
+          "z": 0.008528255854408641,
+          "N2": 746.1872737366382,
+          "Y": 746.1872737366382,
+          "z_back": 0.008528132620625324
+        },
+        {
+          "point_id": "1",
+          "r_m": 67563.25172116331,
+          "z": 0.005572123580139673,
+          "N2": 1137.0440513449662,
+          "Y": 1137.0440513449662,
+          "z_back": 0.005572027490785751
+        },
+        {
+          "point_id": "2",
+          "r_m": 111901.63566317671,
+          "z": 0.0033531717318220906,
+          "N2": 1883.233649617206,
+          "Y": 1883.233649617206,
+          "z_back": 0.0033531220434870578
+        },
+        {
+          "point_id": "3",
+          "r_m": 183687.59061691273,
+          "z": 0.0020387026664497334,
+          "N2": 3091.3807358579047,
+          "Y": 3091.3807358579047,
+          "z_back": 0.0020386956241498057
+        }
+      ]
+    },
+    "line_B": {
+      "slope": 0.01682943970110819,
+      "rs_m": 746.6897791928093,
+      "GM_m3_s2": 33554565297969410000,
+      "intercept": -0.0031846301343421146,
+      "points": [
+        {
+          "point_id": "0",
+          "r_m": 44338.38394201342,
+          "z": 0.008528259319837316,
+          "N2": 746.1869743665642,
+          "Y": 746.1869743665642,
+          "z_back": 0.008528222455546842
+        },
+        {
+          "point_id": "1",
+          "r_m": 67563.25172116331,
+          "z": 0.00557211620332593,
+          "N2": 1137.045544154602,
+          "Y": 1137.045544154602,
+          "z_back": 0.005572085928065156
+        },
+        {
+          "point_id": "2",
+          "r_m": 111901.63566317671,
+          "z": 0.0033531719554148096,
+          "N2": 1883.2335246705356,
+          "Y": 1883.2335246705356,
+          "z_back": 0.0033531570933198066
+        },
+        {
+          "point_id": "3",
+          "r_m": 183687.59061691273,
+          "z": 0.0020387189991971305,
+          "N2": 3091.3560454990456,
+          "Y": 3091.3560454990456,
+          "z_back": 0.0020387168925399225
+        }
+      ]
+    }
+  },
+  "uncertainty": {
+    "D21:P:0:line_B": {
+      "sigma": 1.4022547772860792e-8
+    },
+    "D21:P:1:line_B": {
+      "sigma": 1.4063770504764965e-8
+    },
+    "D21:P:2:line_B": {
+      "sigma": 1.4094873095644954e-8
+    },
+    "D21:P:3:line_B": {
+      "sigma": 1.4113362788113373e-8
+    },
+    "D21:surface:line_B": {
+      "sigma": 1.388981204738217e-8
+    },
+    "intercept:line_A": {
+      "sigma": 0.0049429795863939075
+    },
+    "profile_residual:P:0:line_A": {
+      "sigma": 5.721701202755545e-8
+    },
+    "profile_residual:P:1:line_A": {
+      "sigma": 3.76303934669418e-8
+    },
+    "profile_residual:P:2:line_A": {
+      "sigma": 2.394656729084216e-8
+    },
+    "profile_residual:P:3:line_A": {
+      "sigma": 3.26968000079335e-9
+    },
+    "intercept:line_B": {
+      "sigma": 0.0049429043787370015
+    },
+    "profile_residual:P:0:line_B": {
+      "sigma": 5.721730025331678e-8
+    },
+    "profile_residual:P:1:line_B": {
+      "sigma": 3.763056841565926e-8
+    },
+    "profile_residual:P:2:line_B": {
+      "sigma": 2.3946664813406002e-8
+    },
+    "profile_residual:P:3:line_B": {
+      "sigma": 3.269745590928864e-9
+    },
+    "channel_GM:line_B": {
+      "sigma": 306382575931501.5
+    },
+    "R:surface": {
+      "sigma": 0.13678730961121224
+    },
+    "surface_channel_R:surface:line_B": {
+      "sigma": 0.015997900307716393
+    },
+    "GM": {
+      "sigma": 216644674095717.94
+    },
+    "rs": {
+      "sigma": 0.004820994175415349
+    },
+    "slope": {
+      "sigma": 1.0866134870191134e-7
+    }
+  },
+  "diagnostics": [
+    {
+      "id": "D21:P:0:line_B",
+      "value": 3.4361245258192592e-9,
+      "sigma": 1.4022547772860792e-8,
+      "pull": 0.2450428111551545,
+      "threshold": 4.206764331858238e-8,
+      "passed": true
+    },
+    {
+      "id": "D21:P:1:line_B",
+      "value": -7.335936995671328e-9,
+      "sigma": 1.4063770504764965e-8,
+      "pull": -0.5216195040430893,
+      "threshold": 4.2191311514294894e-8,
+      "passed": true
+    },
+    {
+      "id": "D21:P:2:line_B",
+      "value": 2.2284547982899994e-10,
+      "sigma": 1.4094873095644954e-8,
+      "pull": 0.01581039278018437,
+      "threshold": 4.2284619286934865e-8,
+      "passed": true
+    },
+    {
+      "id": "D21:P:3:line_B",
+      "value": 1.629951752731758e-8,
+      "sigma": 1.4113362788113373e-8,
+      "pull": 1.1548996346246723,
+      "threshold": 4.234008836434012e-8,
+      "passed": true
+    },
+    {
+      "id": "D21:surface:line_B",
+      "value": -8.33267742409678e-9,
+      "sigma": 1.388981204738217e-8,
+      "pull": -0.5999128998773781,
+      "threshold": 4.166943614214651e-8,
+      "passed": true
+    },
+    {
+      "id": "intercept:line_A",
+      "value": -0.010646029219287811,
+      "sigma": 0.0049429795863939075,
+      "pull": -2.1537675875887032,
+      "threshold": 0.014828938759181723,
+      "passed": true
+    },
+    {
+      "id": "profile_residual:P:0:line_A",
+      "value": 1.2323378331680068e-7,
+      "sigma": 5.721701202755545e-8,
+      "pull": 2.1537962041333416,
+      "threshold": 1.7165103608266634e-7,
+      "passed": true
+    },
+    {
+      "id": "profile_residual:P:1:line_A",
+      "value": 9.608935392247525e-8,
+      "sigma": 3.76303934669418e-8,
+      "pull": 2.5535038321321166,
+      "threshold": 1.1289118040082539e-7,
+      "passed": true
+    },
+    {
+      "id": "profile_residual:P:2:line_A",
+      "value": 4.9688335032865155e-8,
+      "sigma": 2.394656729084216e-8,
+      "pull": 2.074966922372518,
+      "threshold": 7.183970187252648e-8,
+      "passed": true
+    },
+    {
+      "id": "profile_residual:P:3:line_A",
+      "value": 7.042299927668277e-9,
+      "sigma": 3.26968000079335e-9,
+      "pull": 2.1538193113575472,
+      "threshold": 9.80904000238005e-9,
+      "passed": true
+    },
+    {
+      "id": "intercept:line_B",
+      "value": -0.0031846301343421146,
+      "sigma": 0.0049429043787370015,
+      "pull": -0.6442831765149063,
+      "threshold": 0.014828713136211005,
+      "passed": true
+    },
+    {
+      "id": "profile_residual:P:0:line_B",
+      "value": 3.68642904743921e-8,
+      "sigma": 5.721730025331678e-8,
+      "pull": 0.6442857372015757,
+      "threshold": 1.7165190075995035e-7,
+      "passed": true
+    },
+    {
+      "id": "profile_residual:P:1:line_B",
+      "value": 3.027526077406528e-8,
+      "sigma": 3.763056841565926e-8,
+      "pull": 0.8045390236908246,
+      "threshold": 1.1289170524697778e-7,
+      "passed": true
+    },
+    {
+      "id": "profile_residual:P:2:line_B",
+      "value": 1.4862095003027181e-8,
+      "sigma": 2.3946664813406002e-8,
+      "pull": 0.6206331912537136,
+      "threshold": 7.183999444021801e-8,
+      "passed": true
+    },
+    {
+      "id": "profile_residual:P:3:line_B",
+      "value": 2.106657208053586e-9,
+      "sigma": 3.269745590928864e-9,
+      "pull": 0.6442878045001447,
+      "threshold": 9.809236772786593e-9,
+      "passed": true
+    },
+    {
+      "id": "channel_GM:line_B",
+      "value": 348981454667776,
+      "sigma": 306382575931501.5,
+      "pull": 1.1390381897755126,
+      "threshold": 919147727794504.5,
+      "passed": true
+    },
+    {
+      "id": "surface_channel_R:surface:line_B",
+      "value": 0.009597346721420763,
+      "sigma": 0.015997900307716393,
+      "pull": 0.599912897118855,
+      "threshold": 0.04799370092314918,
+      "passed": true
+    }
+  ],
+  "missing": [],
+  "warnings": [
+    "Monte-Carlo ausgeschaltet; nur lineare Standardunsicherheiten.",
+    "Kein zusätzlicher gemeinsamer K-Fehler angegeben. D21 kann gemeinsame Fehler nicht ausschließen."
+  ],
+  "monte_carlo": {
+    "requested": 0,
+    "valid": 0,
+    "rejected": 0,
+    "seed": 42
+  },
+  "variables": [
+    {
+      "label": "r:P:0",
+      "value": 44338.38394201342,
+      "sigma": 0
+    },
+    {
+      "label": "z:profile:P:0:line_A",
+      "value": 0.008528255854408641,
+      "sigma": 1e-8
+    },
+    {
+      "label": "z:profile:P:0:line_B",
+      "value": 0.008528259319837316,
+      "sigma": 1e-8
+    },
+    {
+      "label": "r:P:1",
+      "value": 67563.25172116331,
+      "sigma": 0
+    },
+    {
+      "label": "z:profile:P:1:line_A",
+      "value": 0.005572123580139673,
+      "sigma": 1e-8
+    },
+    {
+      "label": "z:profile:P:1:line_B",
+      "value": 0.00557211620332593,
+      "sigma": 1e-8
+    },
+    {
+      "label": "r:P:2",
+      "value": 111901.63566317671,
+      "sigma": 0
+    },
+    {
+      "label": "z:profile:P:2:line_A",
+      "value": 0.0033531717318220906,
+      "sigma": 1e-8
+    },
+    {
+      "label": "z:profile:P:2:line_B",
+      "value": 0.0033531719554148096,
+      "sigma": 1e-8
+    },
+    {
+      "label": "r:P:3",
+      "value": 183687.59061691273,
+      "sigma": 0
+    },
+    {
+      "label": "z:profile:P:3:line_A",
+      "value": 0.0020387026664497334,
+      "sigma": 1e-8
+    },
+    {
+      "label": "z:profile:P:3:line_B",
+      "value": 0.0020387189991971305,
+      "sigma": 1e-8
+    },
+    {
+      "label": "z:surface:surface:line_A",
+      "value": 0.01816608574155206,
+      "sigma": 1e-8
+    },
+    {
+      "label": "z:surface:surface:line_B",
+      "value": 0.018166077257502505,
+      "sigma": 1e-8
+    }
+  ],
+  "correlation_assumption": "Nicht angegeben",
+  "method": "Direkte Gesamtsekante; keine Massenanpassung. Alle Punkte, Linien und Achsenabschnitte werden geprüft.",
+  "conditions": {
+    "receiver": "infinity",
+    "receiver_radius_m": null,
+    "model": "schwarzschild_static_vacuum"
+  },
+  "inputs": {
+    "metadata": {
+      "receiver": "infinity"
+    },
+    "mode": "profile",
+    "profile": [
+      {
+        "line_id": "line_A",
+        "point_id": "0",
+        "profile_id": "P",
+        "r_m": 44338.38394201342,
+        "sigma_z": 1e-8,
+        "z": 0.008528255854408641
+      },
+      {
+        "line_id": "line_B",
+        "point_id": "0",
+        "profile_id": "P",
+        "r_m": 44338.38394201342,
+        "sigma_z": 1e-8,
+        "z": 0.008528259319837316
+      },
+      {
+        "line_id": "line_A",
+        "point_id": "1",
+        "profile_id": "P",
+        "r_m": 67563.25172116331,
+        "sigma_z": 1e-8,
+        "z": 0.005572123580139673
+      },
+      {
+        "line_id": "line_B",
+        "point_id": "1",
+        "profile_id": "P",
+        "r_m": 67563.25172116331,
+        "sigma_z": 1e-8,
+        "z": 0.00557211620332593
+      },
+      {
+        "line_id": "line_A",
+        "point_id": "2",
+        "profile_id": "P",
+        "r_m": 111901.63566317671,
+        "sigma_z": 1e-8,
+        "z": 0.0033531717318220906
+      },
+      {
+        "line_id": "line_B",
+        "point_id": "2",
+        "profile_id": "P",
+        "r_m": 111901.63566317671,
+        "sigma_z": 1e-8,
+        "z": 0.0033531719554148096
+      },
+      {
+        "line_id": "line_A",
+        "point_id": "3",
+        "profile_id": "P",
+        "r_m": 183687.59061691273,
+        "sigma_z": 1e-8,
+        "z": 0.0020387026664497334
+      },
+      {
+        "line_id": "line_B",
+        "point_id": "3",
+        "profile_id": "P",
+        "r_m": 183687.59061691273,
+        "sigma_z": 1e-8,
+        "z": 0.0020387189991971305
+      }
+    ],
+    "schema": "ciq-irp-1.4",
+    "settings": {
+      "anchor": "line_A",
+      "g_si": null,
+      "samples": 0
+    },
+    "surface": [
+      {
+        "case_id": "surface",
+        "line_id": "line_A",
+        "sigma_z": 1e-8,
+        "z": 0.01816608574155206
+      },
+      {
+        "case_id": "surface",
+        "line_id": "line_B",
+        "sigma_z": 1e-8,
+        "z": 0.018166077257502505
+      }
+    ],
+    "synthetic": true
+  },
+  "input_sha256": "b368a9024fbcfbf71c5399cc0d0207fa041fbd75d40b0d32dddf838836fb8ee7"
+}

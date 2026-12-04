@@ -1,0 +1,151 @@
+CIQ IR-P: Archiv des synthetischen Einzelblindtests und der Blindtestserie
+=========================================================================
+
+1. Umfang und Herkunft
+
+Dieses Archiv enthält den Einzeltest vom 03.12.2026 sowie die vorherige
+24-Fälle-Serie und deren Probelauf. Originalcode und historische Prüfberichte
+wurden für die Archivierung nicht verändert. Der unter programs/ abgelegte
+Rechenkern, die CLI und die Serienprogramme sind Kopien der damals verwendeten
+Dateien. SHA256SUMS.txt deckt alle Dateien dieses Archivs außer sich selbst ab.
+
+Die ursprünglichen temporären Dateien waren in dieser Sitzung nicht mehr
+vorhanden. Sie wurden NICHT als physisch erhaltene Originale ausgegeben:
+
+- Einzeltest: input.json und control.json wurden aus dem protokollierten
+  Inhalt wiederhergestellt und stimmen bytegenau mit den vor der Inversion
+  ausgegebenen SHA-256-Werten überein. result.json ist eine neue Inversion und
+  stimmt bytegenau mit dem nach der ursprünglichen Inversion ausgegebenen
+  Ergebnis-Hash überein. generator_original.py gibt den damaligen
+  Generatoraufruf wieder; seine SystemRandom-Ziehung ist nicht reproduzierbar.
+- Serie und Probelauf: Die veröffentlichten Seeds und das Generatorprogramm
+  erzeugten die Inhalte erneut. Für BEIDE Läufe stimmen jeweils alle 24
+  Eingaben, alle 24 vollständigen Inversionsergebnisse, die Kontrollwerte und
+  das Eingabesiegel mit den im ursprünglichen report.json festgehaltenen
+  Hashes überein. Die Empfangsbestätigung receipt.json stimmt ebenfalls überein.
+  Es handelt sich somit um hashverifizierte Rekonstruktionen, nicht um die
+  ursprünglich temporär gespeicherten Dateien.
+- report.json ist jeweils eine unveränderte Kopie des zuvor im Repository
+  gesicherten Originalberichts; die bestehenden Berichte bleiben unangetastet.
+
+SHA-256-Siegel erlauben einen Integritätsvergleich, belegen aber ohne externe
+Zeitverankerung weder Zeitpunkt noch Urheberschaft oder tatsächliche
+Geheimhaltung. Die Prozesse liefen unter derselben Benutzerkennung.
+
+2. Einzelblindtest: Eingabe, Inversion und Kontrolle
+
+Dateien: single/input.json, single/control.json, single/result.json.
+Eingabesiegel: 72c27861249e30fd20e405cc05f0df9a7f2eda02833de2bcfde693aa926b1883
+Kontrollsiegel: 7112bb60bc687efafa7de07cadb3e35dcab38b7d2ddaf461ec891aedf0c9accb
+Ergebnissiegel: 281fdb7d8296a3cea4eb4aecfd6a44c8417064a96039a5b7b1ed72006523b3c7
+
+Korrigierte Rotverschiebungen z, an beiden synthetischen Kanälen identisch:
+  r = 200000 m: 0.00009188835621820601
+  r = 350000 m: 0.00005250453055039017
+  r = 600000 m: 0.00003062663778385932
+  Oberfläche:   0.0008286185767005794
+Referenz: unendlich; keine G-Eingabe im Kern; samples=0; kein Rauschen.
+Unabhängige Linienmessungen werden nicht behauptet.
+
+Der aufgenommene Ablauf: Generator erzeugte Daten und Kontrollwerte getrennt
+und gab deren Hashes aus. Die CLI berechnete und speicherte das Ergebnis
+ausschließlich aus input.json. Anschließend wurden die drei Hashes geprüft und
+erst dann die Kontrollwerte eingelesen. Prüfgrenze: |relative Abweichung| < 1e-9.
+Das Siegel war nicht extern veröffentlicht; Zugriffsbeschränkung war nicht
+nachgewiesen. Die Methode ist deshalb nur im dokumentierten Ablauf blind.
+
+                             Inversion             Kontrolle       rel. Fehler
+GM [m³/s²]      1.6514750898507999e18   1.6514750898489452e18    +1.1231e-12
+R [m]              22203.195963458253      22203.195963437232    +9.4680e-13
+M [kg]          2.4743794702827264e28   2.4743794702799473e28    +1.1231e-12
+
+M wurde erst nach der Inversion aus GM mit G=6.67430e-11 SI berechnet.
+Der Kern gab M und Dichte als null bzw. NICHT BESTIMMBAR aus. Ergebnis:
+PASS für das numerische Vergleichskriterium und 14/14 Kerndiagnosen.
+Keine Monte-Carlo-Simulation. Die verwendeten z-Werte folgen aus derselben
+Schwarzschild-Vorwärtsgleichung, die der Kern voraussetzt.
+
+3. Vollständige Serie und Probelauf
+
+Dateien: series/full/ und series/pilot/; je public/ mit 24 Eingaben und
+seal.json, private/truth.json mit Kontrollwerten, output/ mit 24 vollständigen
+Ergebnissen und receipt.json sowie report.json mit allen Fallbefunden.
+Die Kontrollwerte sind im Archiv inzwischen öffentlich und bei einer
+Wiederholung deshalb nicht mehr blind.
+
+Je vier Körper mit je sechs Fällen: exakte Daten, 4% räumlicher Skalenfehler,
+gemeinsamer Dopplerfehler der Oberfläche, bekannter korrigierter Dopplerfaktor,
+linienabhängiger Dopplerfehler und unabhängiges Gaußrauschen in z mit
+sigma_z=1e-8. Je zwei Körper haben endliche beziehungsweise unendliche
+Empfangsreferenz. Es werden keine Monte-Carlo-Ziehungen ausgeführt.
+
+Prüfkriterien: relative Abweichung unter 1e-9 in exakten und korrigierten
+Fällen; Skalenfehler muss +4% in GM und R zeigen; gemeinsamer Dopplerfehler
+muss D21 bestehen und einen Radiusfehler über 1e-4 erzeugen; linienabhängiger
+Fehler muss D21 nicht bestehen; Rauschfälle: |Pull| <= 3 bei linearer
+Unsicherheitsfortpflanzung. Die vollständigen pro Fall gemessenen Abweichungen,
+Diagnosen, Pulls und PASS/FAIL stehen in den jeweiligen report.json.
+
+Hauptserie, Seed 146220471335166472863788119284238993275:
+  PASS: 24/24 definierte Kriterien.
+  PASS: Skalierungs- und Dopplergegenproben zeigen die erwarteten Fehler,
+        und die korrigierten Fälle rekonstruieren die Kontrollwerte.
+  FAIL als Schutzbehauptung: D21 erkennt den gemeinsamen systematischen
+        Fehler nicht. Bei +4% räumlicher Kalibrierung sind GM und R um +4%
+        verschoben; der gemeinsame Dopplerfehler verändert R um -0.37% bis
+        -1.05%, obwohl D21 besteht.
+  OFFEN: empirischer Nachweis, statistische Abdeckung und Robustheit bei
+        unbekannten systematischen Fehlern.
+
+Probelauf, Seed 20261203:
+  23/24 Kriterien PASS; FAIL bei Fall 012: Radius-Pull -3.0922020472732177,
+  GM-Pull -2.977542173183582; Kernstatus PRUEFUNG_FEHLGESCHLAGEN.
+  Dieser bekannte Seed ist kein unabhängiger Blindlauf; ein einzelner
+  3-sigma-Ausreißer bei Rauschen beweist weder Richtigkeit noch Unrichtigkeit.
+
+Wichtige zusätzliche Einschränkung: Im Seriengenerator sind Profilpositionen
+feste Vielfache des Zielradius; bei endlicher Referenz ist auch der
+Empfangsradius 30 R. Bei bekannter Generierungsregel kann ein Mensch R aus
+den öffentlichen Positionen ableiten. Der Rechenkern erhält kein explizites
+Ziel-R, aber die Serie ist hinsichtlich dieser Information nicht streng blind.
+Die Einzeltestpositionen wurden dagegen fest und unabhängig von R gewählt.
+
+4. Wiederholung und Integrität
+
+Im Folgenden ist ROOT der absolute Pfad zum Repository:
+  ROOT=/home/runner/work/super-bassoon/super-bassoon
+  A="$ROOT/audit/blindtests"
+  (cd "$A" && sha256sum -c SHA256SUMS.txt)
+
+Einzelinversion anhand der veröffentlichten Eingabe:
+  node "$A/programs/cli.cjs" --input "$A/single/input.json" --output /tmp/ciq-single-repeat.json
+  sha256sum /tmp/ciq-single-repeat.json "$A/single/result.json"
+
+Bei identischer Laufzeit sollten die Hashes übereinstimmen; auf anderen
+Laufzeitversionen gegebenenfalls die Zahlen mit der obigen Toleranz vergleichen.
+Da die Kontrolle bereits veröffentlicht ist, ist dies eine Wiederholung,
+kein neuer Blindtest. generator_original.py erzeugt bei Ausführung einen
+neuen zufälligen Fall; niemals auf das Archivverzeichnis zeigen lassen.
+
+Serienwiederholung in einem neuen temporären Verzeichnis:
+  T=$(mktemp -d /tmp/ciq-serie-XXXXXX)
+  python3 "$A/programs/tests/blind_irp.py" generate --public "$T/public" --private "$T/private" --seed 146220471335166472863788119284238993275
+  python3 "$A/programs/tests/blind_irp.py" invert --public "$T/public" --output "$T/output"
+  python3 "$A/programs/tests/blind_irp.py" evaluate --public "$T/public" --private "$T/private" --output "$T/output" --report "$T/report.json"
+  cmp "$T/report.json" "$A/series/full/report.json"
+
+Für den Probelauf denselben Ablauf in einem anderen temporären Verzeichnis
+mit Seed 20261203 und series/pilot/report.json verwenden. evaluate gibt wegen
+des echten FAIL-Befunds Exit-Code 1 zurück, schreibt aber trotzdem den Bericht.
+Ergebnisbytes und receipt können bei anderer Node-/Python-Version abweichen;
+die archivierten SHA-256-Werte beziehen sich auf die dokumentierten Dateien.
+Die ursprünglichen Serienberichte nennen Node v22.23.5.
+
+5. Physikalische Aussage
+
+Alle Daten sind synthetisch und modellintern. Die Schwarzschild-Geometrie,
+statische Beobachter und das jeweilige Referenzmodell sind Voraussetzungen.
+Diese Prüfungen zeigen keine neue astronomische Messung und bestätigen die
+physikalischen Annahmen nicht experimentell. Ein gemeinsamer Spektralfehler
+oder eine zirkuläre reale räumliche Kalibrierung bleibt durch D21 allein
+unentdeckt. Der IR-Operator und die Inversionsgleichungen wurden nicht geändert.
